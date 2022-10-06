@@ -2,15 +2,15 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png)
 #
 Type: Weapon  
-Damage: 11 (Ranged)  
-Knockback: 0.2  
+Damage: 8 (Ranged)  
+Knockback: 0.1  
 Critical Chance: 4%  
-Use Time: 9  
-Velocity: 70  
-Tooltip: _Shoots in bursts of 3, Musket balls are turned into meteor shot_  
-_"Gotta get that W, 3 shots at a time"_  
-Rarity: Green  
-Sell: 40 Silver  
+Use Time: 25  
+Velocity: 15  
+Tooltip: _10% chance to not consume ammo_  
+_"Atleast you can craft with it"_  
+Rarity: Blue  
+Sell: 5 Silver  
 Research: 1 Required  
 Uses Ammo: Bullets   
 
@@ -18,10 +18,10 @@ Uses Ammo: Bullets
 ### Crafting Station:   
 Iron Anvil or Lead Anvil  
 ### Ingredients:  
-1 [Makeshift Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Rifle)  
-12 Meteroite Bars
+15 Ebonwood or 15 Shadewood
+12 Iron Bars or 12 Lead Bars
+15 Ebonstone or 15 Crimstone
 
 ## Notes
-This is intended to be a pre-skeletron rifle used for sustained fire
-The Bursy Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.
-Has 30 Armor Penetration
+This is intended to be an early game rifle that requires the corruption to have been visited atleast once and some mining to have been done
+

@@ -16,11 +16,11 @@ Uses Ammo: Bullets
 
 ## Recipe
 ### Crafting Station:   
-Iron Anvil or Lead Anvil  
+[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
 ### Ingredients:  
-15 Ebonwood or 15 Shadewood
-12 Iron Bars or 12 Lead Bars
-15 Ebonstone or 15 Crimstone
+15 [Ebonwood](https://terraria.wiki.gg/wiki/Ebonwood) or 15 [Shadewood](https://terraria.wiki.gg/wiki/Shadewood)  
+12 [Iron Bars](https://terraria.wiki.gg/wiki/Iron_Bar) or 12 [Lead Bars](https://terraria.wiki.gg/wiki/Lead_Bar)  
+15 [Ebonstone Blocks](https://terraria.wiki.gg/wiki/Ebonstone_Block) or 15 [Crimstone Blocks](https://terraria.wiki.gg/wiki/Crimstone_Block)  
 
 ## Notes
 This is intended to be an early game rifle that requires the corruption to have been visited atleast once and some mining to have been done

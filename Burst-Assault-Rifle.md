@@ -16,10 +16,10 @@ Uses Ammo: Bullets
 
 ## Recipe
 ### Crafting Station:   
-Iron Anvil or Lead Anvil  
+[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
 ### Ingredients:  
 1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
-12 Meteorite Bars
+12 [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar)
 
 ## Notes
 This is intended to be a pre-skeletron rifle used for sustained fire  

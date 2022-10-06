@@ -18,9 +18,9 @@ Uses Ammo: Bullets
 ### Crafting Station:   
 Iron Anvil or Lead Anvil  
 ### Ingredients:  
- 1 Black Lens  
-10 Crimtane Bars or 10 Demonite Bars
+ 1 [Black Lens](https://terraria.wiki.gg/wiki/Black_Lens)  
+10 [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) or 10 [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar)
 
 ## Notes
-This is intended to be an early sniper rifle that gives a use to black lens in the early game and excels at taking out single targets
+This is intended to be an early sniper rifle that gives a use to black lens in the early game and excels at taking out single targets  
 Has 30 Armor Penetration

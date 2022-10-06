@@ -18,7 +18,7 @@ Uses Ammo: Bullets
 ### Crafting Station:   
 Iron Anvil or Lead Anvil  
 ### Ingredients:  
-1 [Makeshift Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Rifle)  
+1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
 12 Meteroite Bars
 
 ## Notes

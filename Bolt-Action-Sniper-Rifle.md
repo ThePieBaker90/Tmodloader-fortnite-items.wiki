@@ -16,7 +16,7 @@ Uses Ammo: Bullets
 
 ## Recipe
 ### Crafting Station:   
-Iron Anvil or Lead Anvil  
+[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
  1 [Black Lens](https://terraria.wiki.gg/wiki/Black_Lens)  
 10 [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) or 10 [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar)

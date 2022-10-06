@@ -22,6 +22,6 @@ Iron Anvil or Lead Anvil
 12 Meteorite Bars
 
 ## Notes
-This is intended to be a pre-skeletron rifle used for sustained fire
-The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.
+This is intended to be a pre-skeletron rifle used for sustained fire  
+The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
 Has 30 Armor Penetration

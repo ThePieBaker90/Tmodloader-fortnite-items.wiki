@@ -1,19 +1,20 @@
 # Charge SMG
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChargeSMG.png)
 #
-Type: Weapon  
-Damage: 12 (Ranged)  
-Knockback: 0.1  
-Critical Chance: 4%  
-Use Time: 64  
-Velocity: 70  
-Tooltip: _90% chance not to consume ammo_  
+* Type: Weapon  
+* Damage: 12 (Ranged)  
+* Knockback: 0.1  
+* Critical Chance: 4%  
+* Use Time: 64  
+* Velocity: 70  
+* Tooltip:   
+_90% chance not to consume ammo_    
 _Shoots in bursts of 32 but has a long reuse time_  
 _"The New Spray and Pray"_  
-Rarity: Lime  
-Sell: 9 Gold  
-Research: 1 Required  
-Uses Ammo: Bullets   
+* Rarity: Lime  
+* Sell: 9 Gold  
+* Research: 1 Required  
+* Uses Ammo: Bullets   
 
 ## Dropped By
 [Elf Copter](https://terraria.wiki.gg/wiki/Elf_Copter) (1.3%)

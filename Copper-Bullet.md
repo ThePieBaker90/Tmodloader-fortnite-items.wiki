@@ -8,7 +8,7 @@
 * Velocity: 16  
 * Tooltip:  
 _a crude bullet made out of a soft metal_  
-* Rarity: Green  
+* Rarity: White  
 * Sell: 2 Copper 
 * Research: 99 Required  
 * Ammo Type: Bullet

@@ -7,8 +7,10 @@
 * Critical Chance: 4%  
 * Use Time: 16  
 * Velocity: 70  
-* Tooltip: _Shoots in bursts of 4, 75% chance to not consume ammo_  
-* _"The Future is Yours"_  
+* Tooltip:   
+_Shoots in bursts of 4_  
+_75% chance to not consume ammo_  
+_"The Future is Yours"_  
 * Rarity: Orange  
 * Sell: 2 Gold  
 * Research: 1 Required  

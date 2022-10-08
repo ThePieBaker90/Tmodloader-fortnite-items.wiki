@@ -15,12 +15,17 @@ _"Fight fire with fire"_
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 
-## Dropped By
-
+## Recipe
+### Crafting Station:   
+[Hellforge](https://terraria.wiki.gg/wiki/Hellforge)
+### Ingredients:  
+* 1 [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun)  
+* 10 [Hellstone Bars](https://terraria.wiki.gg/wiki/Hellstone_Bar)
+* 15 [Bones](https://terraria.wiki.gg/wiki/Bone)
 
 ## Notes
-* This is intended to be an early hardmode shotgun with high armor penetration and range 
-* Has 60 Armor Penetration  
-* Has up to 4 radians of spread
-* Each pellet has up to 0.2 deviation in its velocity
-* Fires 3 Pellets
+* This is intended to be a post dungeon shotgun that fires flames instead of bullets
+* Has up to 10 radians of spread
+* Each pellet has up to 0.5 deviation in its velocity
+* Fires 4 Pellets
+* Due to an issue with invincibility frames, only one flame hits the target

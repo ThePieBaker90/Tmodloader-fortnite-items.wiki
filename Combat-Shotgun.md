@@ -16,11 +16,11 @@ _"Looks like someone needs a better gaming chair"_
 * Uses Ammo: Bullets   
 
 ## Dropped By
-[Pirate Captain](https://terraria.wiki.gg/wiki/Pirate_Captain) (1%)
-[Pirate Corsair](https://terraria.wiki.gg/wiki/Pirate_Corsair) (1%)
-[Pirate Crossbower](https://terraria.wiki.gg/wiki/Pirate_Crossbower) (1%)
-[Pirate Deadeye](https://terraria.wiki.gg/wiki/Pirate_Deadeye) (1%)
-[Pirate Deckhand](https://terraria.wiki.gg/wiki/Pirate_Deckhand) (1%)
+* [Pirate Captain](https://terraria.wiki.gg/wiki/Pirate_Captain) (1%)
+* [Pirate Corsair](https://terraria.wiki.gg/wiki/Pirate_Corsair) (1%)
+* [Pirate Crossbower](https://terraria.wiki.gg/wiki/Pirate_Crossbower) (1%)
+* [Pirate Deadeye](https://terraria.wiki.gg/wiki/Pirate_Deadeye) (1%)
+* [Pirate Deckhand](https://terraria.wiki.gg/wiki/Pirate_Deckhand) (1%)
 
 ## Notes
 * This is intended to be an early hardmode shotgun with high armor penetration and range 

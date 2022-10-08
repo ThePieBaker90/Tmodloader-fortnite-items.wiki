@@ -7,8 +7,10 @@
 * Critical Chance: 4%  
 * Use Time: 9  
 * Velocity: 70  
-* Tooltip: _Shoots in bursts of 3, Musket balls are turned into meteor shot_  
-* _"Gotta get that W, 3 shots at a time"_  
+* Tooltip:   
+_Shoots in bursts of 3_  
+_Musket balls are turned into meteor shot_   
+_"Gotta get that W, 3 shots at a time"_  
 * Rarity: Green  
 * Sell: 40 Silver  
 * Research: 1 Required  
@@ -25,3 +27,4 @@
 * This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
 * The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
 * Has 30 Armor Penetration
+* Has up to 3.5 radians of spread

@@ -1,27 +1,27 @@
 # Burst Assault Rifle
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BurstAR.png)
-#
-Type: Weapon  
-Damage: 11 (Ranged)  
-Knockback: 0.2  
-Critical Chance: 4%  
-Use Time: 9  
-Velocity: 70  
-Tooltip: _Shoots in bursts of 3, Musket balls are turned into meteor shot_  
-_"Gotta get that W, 3 shots at a time"_  
-Rarity: Green  
-Sell: 40 Silver  
-Research: 1 Required  
-Uses Ammo: Bullets   
+## Weapon Stats
+* Type: Weapon  
+* Damage: 11 (Ranged)  
+* Knockback: 0.2  
+* Critical Chance: 4%  
+* Use Time: 9  
+* Velocity: 70  
+* Tooltip: _Shoots in bursts of 3, Musket balls are turned into meteor shot_  
+* _"Gotta get that W, 3 shots at a time"_  
+* Rarity: Green  
+* Sell: 40 Silver  
+* Research: 1 Required  
+* Uses Ammo: Bullets   
 
 ## Recipe
 ### Crafting Station:   
 [Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
 ### Ingredients:  
-1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
-12 [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar)
+* 1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
+* 12 [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar)
 
 ## Notes
-This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
-The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
-Has 30 Armor Penetration
+* This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
+* The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
+* Has 30 Armor Penetration

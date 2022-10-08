@@ -7,8 +7,9 @@
 * Critical Chance: 4%  
 * Use Time: 25  
 * Velocity: 15  
-* Tooltip: _10% chance to not consume ammo_  
-* _"Atleast you can craft with it"_  
+* Tooltip:  
+_10% chance to not consume ammo_  
+_"Atleast you can craft with it"_  
 * Rarity: Blue  
 * Sell: 5 Silver  
 * Research: 1 Required  

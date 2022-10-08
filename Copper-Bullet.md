@@ -13,11 +13,13 @@ _a crude bullet made out of a soft metal_
 * Research: 99 Required  
 * Ammo Type: Bullet
 
-## Recipe
+## Recipe 
 ### Crafting Station:   
 [Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
 ### Ingredients:  
 * 1 [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) or 1 [Tin Bar](https://terraria.wiki.gg/wiki/Tin_Bar)  
 
+
 ## Notes
 * This is intended to be an early bullet so the arms dealer is not required for ammo to use in early guns
+* 1 craft creates 75 copper bullets

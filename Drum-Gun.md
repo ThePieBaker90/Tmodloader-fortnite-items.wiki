@@ -18,11 +18,11 @@ _"It's back for round Two!"_
 
 ## Recipe
 ### Crafting Station:   
-[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
+![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-* 12 [Bee Wax](https://terraria.wiki.gg/wiki/Bee_Wax)
-* 1 [Minishark](https://terraria.wiki.gg/wiki/Minishark)
-* 1 [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts)
+![](https://terraria.wiki.gg/images/b/b3/Bee_Wax.png) [Bee Wax](https://terraria.wiki.gg/wiki/Bee_Wax) (12)  
+![](https://terraria.wiki.gg/images/9/96/Minishark.png) [Minishark](https://terraria.wiki.gg/wiki/Minishark) (1)  
+![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1)  
 
 ## Notes
 * This is intended to be a post queen bee upgrade to the minishark

@@ -17,11 +17,11 @@ _"Fight fire with fire"_
 
 ## Recipe
 ### Crafting Station:   
-[Hellforge](https://terraria.wiki.gg/wiki/Hellforge)
+![](https://terraria.wiki.gg/images/6/67/Hellforge.png) [Hellforge](https://terraria.wiki.gg/wiki/Hellforge)
 ### Ingredients:  
-* 1 [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun)  
-* 10 [Hellstone Bars](https://terraria.wiki.gg/wiki/Hellstone_Bar)
-* 15 [Bones](https://terraria.wiki.gg/wiki/Bone)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
+![](https://terraria.wiki.gg/images/d/dc/Hellstone_Bar.png) [Hellstone Bars](https://terraria.wiki.gg/wiki/Hellstone_Bar) (10)   
+![](https://terraria.wiki.gg/images/2/2c/Bone.png) [Bones](https://terraria.wiki.gg/wiki/Bone) (15)   
 
 ## Notes
 * This is intended to be a post dungeon shotgun that fires flames instead of bullets

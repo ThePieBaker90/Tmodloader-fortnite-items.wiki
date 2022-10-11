@@ -17,7 +17,7 @@ _"The Future is Yours"_
 * Uses Ammo: Bullets   
 
 ## Dropped By
-* [King Slime](https://terraria.wiki.gg/wiki/King_Slime) (50%)
+![](https://terraria.wiki.gg/images/5/5e/Map_Icon_King_Slime.png) [King Slime](https://terraria.wiki.gg/wiki/King_Slime) (50%)
 
 ## Notes
 * This is intended to be an early game version of the UZI with a 4 shot burst   

@@ -17,7 +17,7 @@ _"The New Spray and Pray"_
 * Uses Ammo: Bullets   
 
 ## Dropped By
-* [Elf Copter](https://terraria.wiki.gg/wiki/Elf_Copter) (1.3%)
+![](https://terraria.wiki.gg/images/4/45/Elf_Copter.png) [Elf Copter](https://terraria.wiki.gg/wiki/Elf_Copter) (1.3%)
 
 ## Notes
 * This is intended to be a post plantera, pre golem smg with long uptime yet long downtime aswell   

@@ -18,13 +18,13 @@ _"Speed over power!"_
 
 ## Recipe
 ### Crafting Station:   
-[Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
+![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
 ### Ingredients:  
-* 1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
-* 12 [Hallowed Bars](https://terraria.wiki.gg/wiki/Hallowed_Bar)
-* 1 [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright)
-* 1 [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might)
-* 1 [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)   
+![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bars](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
+![](https://terraria.wiki.gg/images/8/80/Soul_of_Fright.png) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (1)  
+![](https://terraria.wiki.gg/images/3/39/Soul_of_Might.png) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (1)  
+![](https://terraria.wiki.gg/images/0/0f/Soul_of_Sight.png) [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight) (1)  
 
 ## Notes
 * This is intended to be a post mech gun with a fast firing rate but low damage  

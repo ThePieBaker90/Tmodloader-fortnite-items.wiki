@@ -17,10 +17,10 @@ _"Hit 'em where they can't reach you"_
 
 ## Recipe
 ### Crafting Station:   
-[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
+![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-*  1 [Black Lens](https://terraria.wiki.gg/wiki/Black_Lens)  
-* 10 [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) or 10 [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar)
+![](https://terraria.wiki.gg/images/c/c4/Black_Lens.png) [Black Lens](https://terraria.wiki.gg/wiki/Black_Lens) (1)  
+![](https://terraria.wiki.gg/images/c/ce/Crimtane_Bar.png) [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) (10) or ![](https://terraria.wiki.gg/images/6/67/Demonite_Bar.png) [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar) (10)
 
 ## Notes
 * This is intended to be an early sniper rifle that gives a use to black lens in the early game and excels at taking out single targets  

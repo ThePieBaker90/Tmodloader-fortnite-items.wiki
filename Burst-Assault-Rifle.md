@@ -20,11 +20,11 @@ _"Gotta get that W, 3 shots at a time"_
 ### Crafting Station:   
 [Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
 ### Ingredients:  
-* 1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
-* 12 [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
+![](https://terraria.wiki.gg/images/a/a2/Meteorite_Bar.png) [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar) (12)
 
 ## Notes
 * This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
-* The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks,= for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
+* The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks, for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
 * Has 30 Armor Penetration
 * Has up to 3.5 radians of spread

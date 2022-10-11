@@ -18,7 +18,7 @@ _"The last Reality's weapon of choice"_
 
 ## Recipe
 ### Crafting Station:   
-![](https://terraria.wiki.gg/images/f/f3/Ancient_Manipulator_%28placed%29.gif)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
+![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PulseRifle.png) [Pulse Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pulse-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (25)

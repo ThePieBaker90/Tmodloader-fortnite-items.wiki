@@ -15,9 +15,9 @@ _a crude bullet made out of a soft metal_
 
 ## Recipe 
 ### Crafting Station:   
-[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or [Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)   
+![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)
 ### Ingredients:  
-* 1 [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) or 1 [Tin Bar](https://terraria.wiki.gg/wiki/Tin_Bar)  
+![](https://terraria.wiki.gg/images/f/f1/Copper_Bar.png) [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) (1) or ![](https://terraria.wiki.gg/images/d/d6/Tin_Bar.png) [Tin Bar](https://terraria.wiki.gg/wiki/Tin_Bar) (1)   
 
 
 ## Notes

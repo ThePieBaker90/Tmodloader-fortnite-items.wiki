@@ -18,7 +18,7 @@ _"Chrome runs rampant"_
 
 ## Recipe
 ### Crafting Station:   
-[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator) for MK1-MK5   
+![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### MK1 Ingredients:  
 * 1 [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle)  
 * 10 [Vortex Fragment](https://terraria.wiki.gg/wiki/Vortex_Fragment)

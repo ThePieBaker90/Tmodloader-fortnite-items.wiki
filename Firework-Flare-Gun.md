@@ -16,12 +16,12 @@ _"Take them out with style"_
 
 ## Recipe
 ### Crafting Station:   
-![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png) [Tinker's Workbench](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)
+![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
-![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1)  
-![](https://terraria.wiki.gg/images/4/4e/Gold_Bar.png) [Gold Bar](https://terraria.wiki.gg/wiki/Gold_Bar) (12) or ![](https://terraria.wiki.gg/images/d/d2/Platinum_Bar.png) [Platinum Bar](https://terraria.wiki.gg/wiki/Platinum_Bar) (12)  
-![](https://terraria.wiki.gg/images/1/19/Hellstone_Brick.png) [Hellstone Brick](https://terraria.wiki.gg/wiki/Hellstone_Brick) (5) 
+![](https://terraria.wiki.gg/images/7/7f/Confetti_Gun.png) [Confetti Gun](https://terraria.wiki.gg/wiki/Confetti_Gun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Flaregun.png) [Flare Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Flare-Gun) (1)  
+![](https://terraria.wiki.gg/images/3/38/Sparkle_Slime_Balloon.png) [Sparkle Slime Balloon](https://terraria.wiki.gg/wiki/Sparkle_Slime_Balloon) (25) 
 
 ## Notes
-* This is intended to be a flare gun that specializes in crowd control  
+* This is intended to be an upgrade to the flare gun that also shoots fireworks 
 

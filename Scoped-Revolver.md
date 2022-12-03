@@ -1,4 +1,4 @@
-# Revolver
+# Scoped Revolver
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ScopedRevolver.png)
 ## Weapon Stats
 * Type: Weapon  
@@ -17,11 +17,11 @@ _"Slap a scope on it!"_
 
 ## Recipe
 ### Crafting Station:   
-![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
+![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Pistol) (1)  
-![](https://terraria.wiki.gg/images/2/25/Spider_Fang.png) [Spider Fang](https://terraria.wiki.gg/wiki/Spider_Fang) (12)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Revolver.png) [Revolver](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Revolver) (1)  
+![](https://terraria.wiki.gg/images/3/3a/Sniper_Scope.png) [Sniper Scope](https://terraria.wiki.gg/wiki/Sniper_Scope) (1)
 
 ## Notes
-* This is intended to be an early hardmode pistol with a slower firing rate but high damage.
+* This is intended to be a post golem revolver with a slow firing rate but high damage
 

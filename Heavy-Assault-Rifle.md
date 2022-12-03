@@ -16,15 +16,9 @@ _"Hit em Hard!"_
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 
-## Recipe
-### Crafting Station:   
-![](https://terraria.wiki.gg/images/6/67/Hellforge.png) [Hellforge](https://terraria.wiki.gg/wiki/Hellforge)  
-### Ingredients:  
-![](https://terraria.wiki.gg/images/d/dc/Hellstone_Bar.png) [Hellstone Bar](https://terraria.wiki.gg/wiki/Hellstone_Bar) (15)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
-![](https://terraria.wiki.gg/images/2/2c/Bone.png) [Bone](https://terraria.wiki.gg/wiki/Bone) (15)    
+## Dropped By
+![](https://terraria.wiki.gg/images/1/1a/Mothron.png) [Mothron](https://terraria.wiki.gg/wiki/Mothron) (33.33%)
 
 ## Notes
-* This is intended to be a hellstone assault rifle that fires explosive bullets when musket balls are fired
-* Has up to 2 radians of spread
+* This is intended a slow firing assault rifle with high armor penetration
 * Has 70 Armor Penetration

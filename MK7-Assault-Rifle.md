@@ -21,7 +21,5 @@ _"One of the seven"_
 
 
 ## Notes
-* This is intended to be an inaccurate but fast and hard hitting assault rifle   
-* Has 3 Armor Penetration
-* Has up to 7 Radians of Spread
-* Is referred to as "LMG" internally
+* This is Intended to be a very fast damage assault rifle that has a low punishment for missing shots 
+* Is referred to as "MK7AR" internally

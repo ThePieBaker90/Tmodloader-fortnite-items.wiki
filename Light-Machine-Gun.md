@@ -6,7 +6,7 @@
 * Knockback: 0.3  
 * Critical Chance: 4%  
 * Use Time: 7  
-* Velocity: 70  
+* Velocity: 7  
 * Tooltip:   
 _70% chance to not consume ammo_  
 _"Hit em hard and fast... or miss em hard and fast"_  

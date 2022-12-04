@@ -16,7 +16,7 @@ _"Is it really a shotgun at this point?"_
 * Uses Ammo: Bullets   
 
 ## Sold By
-![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) (25 Gold)  
+![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) in hardmode (25 Gold)  
 
 
 ## Notes

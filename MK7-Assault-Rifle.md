@@ -17,7 +17,7 @@ _"One of the seven"_
 * Uses Ammo: Bullets   
 
 ## Sold By
-![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) after empress of light has been defeated (15 Gold)  
+![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) after defeating empress of light (15 Gold)  
 
 
 ## Notes

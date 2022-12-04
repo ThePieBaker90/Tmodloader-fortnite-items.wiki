@@ -16,8 +16,9 @@ _"One of the seven"_
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 
-## Dropped By
-![](https://terraria.wiki.gg/images/e/e9/Map_Icon_Duke_Fishron.png) [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) (20%)
+## Sold By
+![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) after empress of light has been defeated (15 Gold)  
+
 
 ## Notes
 * This is intended to be an inaccurate but fast and hard hitting assault rifle   

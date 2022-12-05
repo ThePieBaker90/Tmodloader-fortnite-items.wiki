@@ -2,4 +2,6 @@
 
 Welcome to the Tmodloader-fortnite-items wiki!
 
+Items can be accessed on the side bar
+
 This is Currently WIP

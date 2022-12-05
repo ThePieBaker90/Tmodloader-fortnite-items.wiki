@@ -17,7 +17,7 @@ _"I really love to Chug Jug with you"_
 * Research: 20 Required  
 
 ## Dropped By
-UNFINISHED
+![](https://terraria.wiki.gg/images/8/82/Map_Icon_Moon_Lord.png) [Moon Lord](https://terraria.wiki.gg/wiki/Moon_Lord), drops 5-15 (100%)
 
 ## Notes
 UNFINISHED

@@ -1,4 +1,4 @@
-# MK7 Assault Rifle
+# MK-Seven Assault Rifle
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MK7AR.png)
 ## Weapon Stats
 * Type: Weapon  

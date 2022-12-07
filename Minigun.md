@@ -27,4 +27,4 @@ _"Miss? you'll hit eventually!"_
 ## Notes
 * This is intended to be an inaccurate but fast gun used for groups of enemies   
 * Has 3 Armor Penetration
-* Has up to 7 Radians of Spread
+* Has up to 7 Degrees of Spread

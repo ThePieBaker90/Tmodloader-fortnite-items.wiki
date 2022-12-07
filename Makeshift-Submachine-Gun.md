@@ -25,5 +25,5 @@ _"Can kill with enough time"_
 
 ## Notes
 * This is intended to be an early game smg that requires the corruption to have been visited at least once and some mining to have been done
-* Has up to 10 radians of spread
+* Has up to 10 Degrees of spread
 * In Fortnite, this weapon shares its model with the tactical smg

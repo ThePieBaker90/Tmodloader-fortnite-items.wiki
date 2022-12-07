@@ -9,7 +9,7 @@
 * Velocity: 15  
 * Tooltip:  
 _"Infests every part of the island"_  
-* Rarity: Light Red  
+* Rarity: Blue  
 * Sell: 5 Silver  
 * Research: 1 Required  
 * Ammo Used: Bullets   

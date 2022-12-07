@@ -28,4 +28,4 @@ _"Fight fire with fire"_
 * Has up to 10 Degrees of spread
 * Each pellet has up to 0.5 deviation in its velocity
 * Fires 4 Pellets
-* Due to an issue with invincibility frames, only one flame hits the target, this will be fixed when 1.4.4 comes to Tmod Loader
+* Due to an issue with invincibility frames, only one flame hits the target, this will be fixed when 1.4.4 comes to Tmod Loader. To account for this, damage has been increased significantly

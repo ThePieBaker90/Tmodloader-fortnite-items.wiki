@@ -27,8 +27,8 @@ _"The island has grown wild, and so must you"_
 ![](https://terraria.wiki.gg/images/3/36/Ectoplasm.png) [Ectoplasm](https://terraria.wiki.gg/wiki/Ectoplasm) (10)  
 
 ## Notes
-* This is intended to be an early hardmode shotgun with high armor penetration and range 
-* Has 60 Armor Penetration  
-* Has up to 4 radians of spread
+* This is intended to be a post plantera shotgun that turns chlorophyte bullets into primal bullets that increase the fire rate and damage of the gun
+* The Primal Shotgun fires two shots, each one with a delay of 11 ticks, for a total of 22 ticks. The delay between one burst and the next is 44 ticks. One complete use of the weapon (including the delay) takes 66 ticks.   
+* Has up to 60 radians of spread (Outdated need to change)
 * Each pellet has up to 0.2 deviation in its velocity
-* Fires 3 Pellets
+* Fires 16 Pellets

@@ -29,4 +29,4 @@ _"Speed over power!"_
 ## Notes
 * This is intended to be a post mech gun with a fast firing rate but low damage  
 * Has 10 Armor Penetration
-* Has up to 2 radians of spread
+* Has up to 2 Degrees of spread

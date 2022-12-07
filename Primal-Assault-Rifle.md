@@ -28,4 +28,4 @@ _"There is a primal force that binds us all"_
 
 ## Notes
 * This is intended to be a post plantera assault rifle that turns chlorophyte bullets into primal bullets that increase the fire rate and damage of the gun
-* Has up to 10 radians of spread
+* Has up to 10 Degrees of spread

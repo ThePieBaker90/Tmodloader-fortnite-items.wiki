@@ -25,7 +25,7 @@ _"Fight fire with fire"_
 
 ## Notes
 * This is intended to be a post dungeon shotgun that fires flames instead of bullets
-* Has up to 10 radians of spread
+* Has up to 10 Degrees of spread
 * Each pellet has up to 0.5 deviation in its velocity
 * Fires 4 Pellets
-* Due to an issue with invincibility frames, only one flame hits the target
+* Due to an issue with invincibility frames, only one flame hits the target, this will be fixed when 1.4.4 comes to Tmod Loader

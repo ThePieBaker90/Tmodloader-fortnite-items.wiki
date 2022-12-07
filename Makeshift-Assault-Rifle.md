@@ -25,4 +25,4 @@ _"Atleast you can craft with it"_
 
 ## Notes
 * This is intended to be an early game rifle that requires the corruption to have been visited atleast once and some mining to have been done
-* Has up to 10 radians of spread
+* Has up to 10 Degrees of spread

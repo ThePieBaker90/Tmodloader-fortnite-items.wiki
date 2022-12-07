@@ -21,5 +21,5 @@ _"Hit em hard and fast... or miss em hard and fast"_
 ## Notes
 * This is intended to be an inaccurate but fast and hard hitting assault rifle   
 * Has 3 Armor Penetration
-* Has up to 7 Radians of Spread
+* Has up to 7 Degrees of Spread
 * Is referred to as "LMG" internally

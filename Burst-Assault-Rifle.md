@@ -27,4 +27,4 @@ _"Gotta get that W, 3 shots at a time"_
 * This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
 * The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks, for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  
 * Has 30 Armor Penetration
-* Has up to 3.5 radians of spread
+* Has up to 3.5 Degrees of spread

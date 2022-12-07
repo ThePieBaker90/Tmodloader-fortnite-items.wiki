@@ -40,7 +40,7 @@ _"Chrome will consume all"_
 * This is intended to be a lunar events shotgun that grows in power throughout the event
 * Fires (4|5|6|7|8) Bullets per shot 
 * Has 60 Armor Penetration
-* Has up to 4 radians of spread
+* Has up to 4 Degrees of spread
 
 ## Trivia
 * This is one of two weapons to have multiple versions (The other being the [EvoChrome Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/EvoChrome-Assault-Rifle))

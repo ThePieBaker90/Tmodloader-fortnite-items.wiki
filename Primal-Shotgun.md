@@ -16,12 +16,15 @@ _"The island has grown wild, and so must you"_
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 
-## Dropped By
-![](https://terraria.wiki.gg/images/thumb/3/37/Pirate_Captain.png/35px-Pirate_Captain.png) [Pirate Captain](https://terraria.wiki.gg/wiki/Pirate_Captain) (1%)  
-![](https://terraria.wiki.gg/images/thumb/e/e5/Pirate_Corsair.png/33px-Pirate_Corsair.png) [Pirate Corsair](https://terraria.wiki.gg/wiki/Pirate_Corsair) (1%)  
-![](https://terraria.wiki.gg/images/thumb/7/7b/Pirate_Crossbower.png/36px-Pirate_Crossbower.png) [Pirate Crossbower](https://terraria.wiki.gg/wiki/Pirate_Crossbower) (1%)  
-![](https://terraria.wiki.gg/images/thumb/7/7b/Pirate_Deadeye.png/27px-Pirate_Deadeye.png) [Pirate Deadeye](https://terraria.wiki.gg/wiki/Pirate_Deadeye) (1%)  
-![](https://terraria.wiki.gg/images/thumb/b/b8/Pirate_Deckhand.png/18px-Pirate_Deckhand.png) [Pirate Deckhand](https://terraria.wiki.gg/wiki/Pirate_Deckhand) (1%)  
+## Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
+![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (8)  
+![](https://terraria.wiki.gg/images/b/b6/Stinger.png) [Stinger](https://terraria.wiki.gg/wiki/Stinger) (5)  
+![](https://terraria.wiki.gg/images/6/61/Jungle_Spores.png) [Jungle Spores](https://terraria.wiki.gg/wiki/Jungle_Spores) (3)  
+![](https://terraria.wiki.gg/images/3/36/Ectoplasm.png) [Ectoplasm](https://terraria.wiki.gg/wiki/Ectoplasm) (10)  
 
 ## Notes
 * This is intended to be an early hardmode shotgun with high armor penetration and range 

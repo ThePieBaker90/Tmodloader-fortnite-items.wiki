@@ -26,4 +26,4 @@ _"Drop the Hammer"_
 
 ## Notes
 * This is intended to be a hellstone assault rifle that fires explosive bullets when musket balls are fired
-* Has up to 2 radians of spread
+* Has up to 2 Degrees of spread

@@ -21,7 +21,7 @@ _"Sounds like a whisper"_
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SMG.png) [Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Submachine-Gun) (1)  
 ![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bar](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
-![](https://terraria.wiki.gg/images/a/ad/Soul_of_Fright.gif) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Fright) (10)
+![](https://terraria.wiki.gg/images/a/ad/Soul_of_Fright.gif) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (10)
 
 ## Notes
 * This is intended to be a post skeletron prime SMG with a tighter spread than the regular submachine gun and higher damage

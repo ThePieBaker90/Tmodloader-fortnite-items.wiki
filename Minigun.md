@@ -1,4 +1,4 @@
-# Light Machine Gun
+# Minigun
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Minigun.png)
 ## Weapon Stats
 * Type: Weapon  

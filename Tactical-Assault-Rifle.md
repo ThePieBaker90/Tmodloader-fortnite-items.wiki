@@ -16,8 +16,8 @@ _"Standard issue I.O. guard rifle"_
 * Uses Ammo: Bullets   
 
 ## Dropped By
-
-
+![](https://terraria.wiki.gg/images/d/d3/Elf_Archer.png) [Elf Archer](https://terraria.wiki.gg/wiki/Elf_Archer) (1.3%)  
+![](https://terraria.wiki.gg/images/f/fb/Zombie_Elf.png) [Zombie Elf](https://terraria.wiki.gg/wiki/Zombie_Elf) (1.3%)  
 
 ## Notes
 * This is intended to be an accurate and fast assault rifle that deals a moderate amount of damage each shot

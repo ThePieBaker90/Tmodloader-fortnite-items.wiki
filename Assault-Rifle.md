@@ -25,4 +25,4 @@ _"Gotta get that W"_
 
 ## Notes
 * This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 
-Is referred to as "Scar" internally
+* Is referred to as "Scar" internally

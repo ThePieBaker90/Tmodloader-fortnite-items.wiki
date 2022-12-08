@@ -27,4 +27,5 @@ or
 
 ## Notes
 * This is intended to be a post EoC minigun that does not use any ammunition and bounces off walls 
+* The Sideways Minigun fires four shots, each one with a delay of 5 ticks, for a total of 20 ticks. The delay between one burst and the next is 0 ticks. One complete use of the weapon (including the delay) takes 20 ticks.  
 * Has up to 8 Degrees of Spread

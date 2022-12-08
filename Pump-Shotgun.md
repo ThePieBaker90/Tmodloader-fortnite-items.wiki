@@ -15,8 +15,8 @@ _"He's cracked! He's cracked!"_
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 
-## Dropped By
-
+## Sold by
+![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) once skeletron has been defeated (20 Gold)  
 
 ## Notes
 * This is intended to be a post skeletron shotgun that deals high damage and knockback at the cost of speed

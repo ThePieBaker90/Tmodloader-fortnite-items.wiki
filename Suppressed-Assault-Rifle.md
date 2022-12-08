@@ -24,7 +24,4 @@ _"Gotta get that W, quietly..."_
 ![](https://terraria.wiki.gg/images/4/44/Soul_of_Might.gif) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (10)
 
 ## Notes
-* This is intended to be a direct upgrade to the assault rifle with higher damage and armor penetration. Also intended to be a longer range version of the mega shark
-* Has 30 Armor Penetration
-* Is referred to as "SilencedScar" internally
-
+* This is intended to be an easier to use and faster firing equivalent to the silenced assault rifle.

@@ -1,0 +1,28 @@
+# Assault Rifle
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Scar.png)
+## Weapon Stats
+* Type: Weapon  
+* Damage: 11 (Ranged)  
+* Knockback: 0.2  
+* Critical Chance: 4%  
+* Use Time: 13  
+* Velocity: 7  
+* Tooltip:   
+_25% chance to not consume ammo_   
+_"Gotta get that W"_  
+* Rarity: Green  
+* Sell: 1 Gold 50 Silver  
+* Research: 1 Required  
+* Uses Ammo: Bullets   
+
+## Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
+![](https://terraria.wiki.gg/images/4/4e/Gold_Bar.png) [Gold Bar](https://terraria.wiki.gg/wiki/Gold_Bar) (12) or ![](https://terraria.wiki.gg/images/d/d2/Platinum_Bar.png) [Platinum Bar](https://terraria.wiki.gg/wiki/Platinum_Bar) (12)  
+![](https://terraria.wiki.gg/images/d/d9/Spiky_Ball.png) [Spiky Ball](https://terraria.wiki.gg/wiki/Spiky_Ball) (25)
+
+## Notes
+* This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 
+

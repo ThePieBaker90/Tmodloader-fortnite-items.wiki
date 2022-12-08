@@ -20,7 +20,7 @@ _"Gotta get that W, quietly..."_
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Scar.png) [Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Assault-Rifle) (1)  
-![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bar](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12) 
+![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bar](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
 ![](https://terraria.wiki.gg/images/4/44/Soul_of_Might.gif) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (10)
 
 ## Notes

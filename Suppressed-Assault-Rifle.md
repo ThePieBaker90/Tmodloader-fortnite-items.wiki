@@ -26,4 +26,5 @@ _"Gotta get that W, quietly..."_
 ## Notes
 * This is intended to be a direct upgrade to the assault rifle with higher damage and armor penetration. Also intended to be a longer range version of the mega shark
 * Has 30 Armor Penetration
+* Is referred to as "SilencedScar" internally
 

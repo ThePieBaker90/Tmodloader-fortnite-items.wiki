@@ -25,3 +25,4 @@ _"Sounds like a whisper"_
 
 ## Notes
 * This is intended to be a post skeletron prime SMG with a tighter spread than the regular submachine gun and higher damage
+* Has up to 4 Degrees of Spread

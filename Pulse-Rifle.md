@@ -17,10 +17,11 @@ _"Dr Slone's weapon of choice"_
 
 ## Recipe
 ### Crafting Station:   
-![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
+![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PulseRifle.png) [Pulse Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pulse-Rifle) (1)  
-![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (25)
+![](https://terraria.wiki.gg/images/0/05/Magic_Missile.png) [Magic Missile](https://terraria.wiki.gg/wiki/Magic_Missile) (1)  
+![](https://terraria.wiki.gg/images/c/c0/Spectre_Bar.png) [Spectre Bar](https://terraria.wiki.gg/wiki/Spectre_Bar) (10)  
+![](https://terraria.wiki.gg/images/2/21/Martian_Conduit_Plating.png) [Martian Conduit Plating](https://terraria.wiki.gg/wiki/Martian_Conduit_Plating) (25)
 
 ## Notes
 * This is intended to be a magic gun useful against groups of enemies

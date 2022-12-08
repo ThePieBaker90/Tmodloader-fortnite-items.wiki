@@ -8,9 +8,9 @@
 * Use Time: 17  
 * Velocity: 12  
 * Tooltip:  
-_10% chance to not consume ammo_  
+_30% chance to not consume ammo_  
 _Turns musket balls into explosive bullets_  
-_"Drop the Hammer"_  
+_"Hit them hard and hit them fast!"_  
 * Rarity: Orange  
 * Sell: 3 Gold 60 Silver  
 * Research: 1 Required  

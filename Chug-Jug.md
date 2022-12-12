@@ -4,12 +4,12 @@
 * Type: Potion  
 * Heals: 400 Health  
 * Applies: 100% Shield  
-* Duration: 8 Minutes  
-* Use Time: 120  
+* Duration: 4 Minutes  
+* Use Time: 900  
 * Tooltip:   
 _Heals the User 400 Health_  
 _Grants "100% Shield" buff_  
-_Has a 12 second drink time but applies no potion sickness_  
+_Has a 15 second drink time but applies no potion sickness_  
 _"I really love to Chug Jug with you"_  
 * Rarity: Purple  
 * Sell: 1 Gold  

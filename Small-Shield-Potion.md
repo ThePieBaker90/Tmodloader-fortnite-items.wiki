@@ -29,5 +29,5 @@ _"Minis Here!"_
 ![](https://calamitymod.wiki.gg/images/4/49/Blood_Orb.png) [Blood Orb](https://calamitymod.wiki.gg/wiki/Blood_Orb) (15)
 
 ## Notes
-This is intended to be a potion with a very long use time but a significant buff and healing additionally applying no potion sickness
+* This is intended to be a slightly more potent ironskin potion but with a shorter buff time
 

@@ -1,5 +1,5 @@
 # Chug Jug
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChugJug.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Buffs/Shield100.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChugJug.png)
 ## Stats
 * Type: Potion  
 * Heals: 400 Health  
@@ -9,8 +9,7 @@
 * Tooltip:   
 _Heals the User 400 Health_  
 _Grants "100% Shield" buff_  
-_Quick heal grants health and has an instant drinking time but grants no buff_  
-_Standard drinking grants health and buff but has a 2 second drinking time_  
+_Has a 12 second drink time but applies no potion sickness_  
 _"I really love to Chug Jug with you"_  
 * Rarity: Purple  
 * Sell: 1 Gold  
@@ -19,5 +18,13 @@ _"I really love to Chug Jug with you"_
 ## Dropped By
 ![](https://terraria.wiki.gg/images/8/82/Map_Icon_Moon_Lord.png) [Moon Lord](https://terraria.wiki.gg/wiki/Moon_Lord), drops 5-15 (100%)
 
+## Calamity Exclusive Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)
+### Ingredients:  
+![](https://terraria.wiki.gg/images/1/16/Bottled_Water.png) [Bottled Water](https://terraria.wiki.gg/wiki/Bottled_Water) (1)  
+![](https://calamitymod.wiki.gg/images/4/49/Blood_Orb.png) [Blood Orb](https://calamitymod.wiki.gg/wiki/Blood_Orb) (60)
+
 ## Notes
-UNFINISHED
+This is intended to be a potion with a very long use time but a significant buff and healing additionally applying no potion sickness
+

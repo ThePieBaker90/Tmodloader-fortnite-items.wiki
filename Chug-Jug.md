@@ -1,7 +1,7 @@
 # Chug Jug
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChugJug.png)
 ## Stats
-* Type: Potion  
+* Type: Buff Potion  
 * Heals: 400 Health  
 * Applies: 100% Shield  
 * Duration: 4 Minutes  

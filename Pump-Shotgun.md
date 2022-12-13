@@ -2,7 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PumpShotgun.png)
 #
 * Type: Weapon  
-* Damage: 17 (Ranged)  
+* Damage: 23 (Ranged)  
 * Knockback: 5  
 * Critical Chance: 6%  
 * Use Time: 70  

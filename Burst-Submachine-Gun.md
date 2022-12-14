@@ -2,7 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BurstSMG.png)
 ## Weapon Stats
 * Type: Weapon  
-* Damage: 2 (Ranged)  
+* Damage: 4 (Ranged)  
 * Knockback: 0.2  
 * Critical Chance: 4%  
 * Use Time: 16  

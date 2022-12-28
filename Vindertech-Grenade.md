@@ -19,3 +19,4 @@ _"Throw 'em and hope"_
 
 ## Notes
 * This is intended to be a grenade that doesn't explode upon impact but rewards predictions with higher damage 
+* This item is unavailable when Secrets of the Shadows is installed due to AI changes within that mod

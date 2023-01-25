@@ -9,8 +9,8 @@
 * Velocity: 20  
 * Tooltip:  
 _Shoots arrows at a high velocity_  
-_Changes Wooden Arrows into Stink Arrows_  
-_"Like a long range stink grenade"_  
+_Changes Wooden Arrows into Primal Stink Arrows_  
+_"Like a long range stink grenade!"_  
 * Rarity: Yellow  
 * Sell: 10 Gold  
 * Research: 1 Required  

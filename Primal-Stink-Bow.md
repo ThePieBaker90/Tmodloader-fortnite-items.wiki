@@ -26,5 +26,5 @@ _"Like a long range stink grenade!"_
 
 ## Notes
 * This is intended to be a ranged alternative to the toxic flask which serves as a long range crowd control weapon
-* This bow turns wooden arrows into [Stink Arrows](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Stink-Arrow)
+* This bow turns wooden arrows into [Stink Arrows](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Primal-Stink-Arrow)
 * Has the ability to scope

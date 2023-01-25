@@ -5,7 +5,7 @@
 * Damage: 120 (Ranged)  
 * Knockback: 2  
 * Critical Chance: 4%  
-* Use Time: 22  
+* Use Time: 21  
 * Velocity: 20  
 * Tooltip:  
 _Shoots arrows at a high velocity_  

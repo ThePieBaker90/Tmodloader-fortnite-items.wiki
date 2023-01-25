@@ -1,3 +1,17 @@
 # Mechanical Parts
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MechanicalParts.png)  
-If you see this after January 25th 2023, please pester me to finish this page
+## Stats
+* Type: Material  
+* Tooltip:   
+_Used to craft mechanical weapons_  
+* Rarity: Pink  
+* Sell: 10 Silver  
+* Research: 20 Required  
+
+## Dropped By
+![](https://terraria.wiki.gg/images/d/d9/Frankenstein.png) [Frankenstein](https://terraria.wiki.gg/wiki/Frankenstein) (10%)  
+![](https://terraria.wiki.gg/images/e/e8/Fritz.png) [Fritz](https://terraria.wiki.gg/wiki/Fritz) (10%)  
+
+## Notes
+* This is intended to be a material for the mechanical bow
+

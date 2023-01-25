@@ -2,10 +2,10 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PrimalStinkBow.png)
 ## Weapon Stats
 * Type: Weapon  
-* Damage: 59 (Ranged)  
+* Damage: 120 (Ranged)  
 * Knockback: 2  
 * Critical Chance: 4%  
-* Use Time: 25  
+* Use Time: 22  
 * Velocity: 20  
 * Tooltip:  
 _Shoots arrows at a high velocity_  

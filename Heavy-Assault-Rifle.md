@@ -19,6 +19,14 @@ _"Hit em Hard!"_
 ## Dropped By
 ![](https://terraria.wiki.gg/images/1/1a/Mothron.png) [Mothron](https://terraria.wiki.gg/wiki/Mothron) (33.33%)
 
+## Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedHeavyAR.png) [Modified Heavy Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Heavy-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+
+
 ## Notes
 * This is intended a slow firing assault rifle with high armor penetration
 * Has 70 Armor Penetration

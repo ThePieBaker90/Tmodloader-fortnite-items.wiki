@@ -18,6 +18,15 @@ _"He's cracked! He's cracked!"_
 ## Sold by
 ![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) once skeletron has been defeated (20 Gold)  
 
+OR  
+
+## Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedPumpShotgun.png) [Modified Pump Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Pump-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+
 ## Notes
 * This is intended to be a post skeletron shotgun that deals high damage and knockback at the cost of speed
 * Has 10 Armor Penetration  

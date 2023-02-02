@@ -20,7 +20,7 @@ _"Give them the L"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Scar.png) [Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Scar) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Scar.png) [Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Assault-Rifle) (1)  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes

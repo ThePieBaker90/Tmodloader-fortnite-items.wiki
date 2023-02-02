@@ -23,6 +23,14 @@ _"Gotta get that W"_
 ![](https://terraria.wiki.gg/images/4/4e/Gold_Bar.png) [Gold Bar](https://terraria.wiki.gg/wiki/Gold_Bar) (12) or ![](https://terraria.wiki.gg/images/d/d2/Platinum_Bar.png) [Platinum Bar](https://terraria.wiki.gg/wiki/Platinum_Bar) (12)  
 ![](https://terraria.wiki.gg/images/d/d9/Spiky_Ball.png) [Spiky Ball](https://terraria.wiki.gg/wiki/Spiky_Ball) (25)
 
+OR  
+
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedAR.png) [Modified Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+
 ## Notes
 * This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 
 * Is referred to as "Scar" internally

@@ -42,4 +42,4 @@ _"For... Hunting... "_
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 ## Notes
 * This is intended to be an post calamitas close rifle that is faster than other sniper rifles an has a high crit chance
-* Has 30 Armor Penetration
+* Has 50 Armor Penetration

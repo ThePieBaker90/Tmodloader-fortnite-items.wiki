@@ -23,6 +23,12 @@ _"Gotta get that W, 3 shots at a time"_
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/a/a2/Meteorite_Bar.png) [Meteorite Bars](https://terraria.wiki.gg/wiki/Meteorite_Bar) (12)
 
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedBurstAR.png) [Modified Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Burst-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+
 ## Notes
 * This is intended to be a pre-[skeletron](https://terraria.wiki.gg/wiki/Skeletron) rifle used for sustained fire  
 * The Burst Assault Rifle fires three shots, each one with a delay of 3 ticks, for a total of 9 ticks. The delay between one burst and the next is 30 ticks. One complete use of the weapon (including the delay) takes 39 ticks.  

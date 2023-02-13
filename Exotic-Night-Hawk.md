@@ -1,5 +1,5 @@
 # Exotic Night Hawk
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ScopedRevolver.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticNightHawk.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 300 (Ranged)  

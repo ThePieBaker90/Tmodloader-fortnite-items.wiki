@@ -21,6 +21,7 @@ _"The last Reality's weapon of choice"_
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PulseRifle.png) [Pulse Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pulse-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
 ![](https://terraria.wiki.gg/images/b/b0/Nebula_Fragment.png) [Nebula Fragment](https://terraria.wiki.gg/wiki/Nebula_Fragment) (15)
 
 ## Notes

@@ -4,7 +4,7 @@
 * Type: Weapon  
 * Damage: 25 (Ranged)  
 * Knockback: 3  
-* Critical Chance: 4%  
+* Critical Chance: 0%  
 * Use Time: 13  
 * Velocity: 15  
 * Tooltip:  

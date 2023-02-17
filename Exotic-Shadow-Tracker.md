@@ -11,7 +11,7 @@
 _Exotic Weapon_   
 _35% chance to not use ammo_  
 _Shoots ichor bullets instead of musket balls_  
-_"Track them and wait for your moment to strike"_  
+_"Reese's weapon of choice"_  
 * Rarity: Exotic  
 * Sell: 8 Gold  
 * Research: 1 Required  

@@ -8,9 +8,9 @@
 * Use Time: 45  
 * Velocity: 20  
 * Tooltip:   
-_A single slug shotgun with a high crit rate_    
-_"Is it really a shotgun at this point?"_  
-* Rarity: Light Red  
+_A single slug "Shotgun" that fires a projectile which destroys tiles_    
+_"Chaos Double Agent's weapon of choice"_  
+* Rarity: Exotic  
 * Sell: 5 Gold
 * Research: 1 Required  
 * Uses Ammo: Bullets   

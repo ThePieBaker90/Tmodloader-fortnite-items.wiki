@@ -1,0 +1,30 @@
+# Exotic Heisted Explosive Assault Rifle
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedExplosiveAR.png)
+## Weapon Stats
+* Type: Weapon  
+* Damage: 73 (Ranged)  
+* Knockback: 0.2  
+* Critical Chance: 4%  
+* Use Time: 17  
+* Velocity: 20  
+* Tooltip:   
+_25% chance to not consume ammo_   
+_Fires an explosive projectile_  
+_Right click to zoom out_  
+_"Cold Blooded Ace's weapon of choice"_  
+* Rarity: Exotic  
+* Sell: 7 Gold 20 Silver  
+* Research: 1 Required  
+* Uses Ammo: Bullets   
+
+## Calamity Exclusive Recipe
+### Crafting Station:   
+![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
+### Ingredients:  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/RedEyeAR.png) [Red-Eye Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Red-Eye-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
+![](https://calamitymod.wiki.gg/images/f/f7/Perennial_Bar.png) [Perennial Bar](https://calamitymod.wiki.gg/wiki/Perennial_Bar) (6)
+
+## Notes
+* This is intended to be a long range post Plantera assault rifle sniper rifle hybrid which excels in group damage
+* All projectiles fired are replaced with the Rocket III projectile

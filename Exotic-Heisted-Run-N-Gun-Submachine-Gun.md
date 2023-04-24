@@ -28,6 +28,7 @@ _"Hotwire's weapon of choice"_
 
 ## Notes
 WIP
-* This is intended to be a post Polterghast smg with an extremely high fire rate which shreds anything without armor in its path
-* Has up to 6 Degrees of Spread
+* This is intended to be a post Yharon smg with a Light speed fire rate
+* Has up to 3 Degrees of Spread
 * Has a 70% chance to not consume ammo
+* When fired applies the slapped up buff to the user for 1 second (60 ticks)

@@ -1,5 +1,5 @@
 # Six Shooter
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SixShooter.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SixShooter.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 25 (Ranged)  
@@ -20,7 +20,7 @@ _"This town ain't big enough..."_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Pistol) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Pistol) (1)  
 ![](https://calamitymod.wiki.gg/images/0/0e/Sulphuric_Scale.png) [Sulphuric Scale](https://calamitymod.wiki.gg/wiki/Sulphuric_Scale) (15)
 
 OR

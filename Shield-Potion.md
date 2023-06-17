@@ -1,5 +1,5 @@
 # Shield Potion
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ShieldPotion.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ShieldPotion.png)
 ## Stats
 * Type: Buff Potion  
 * Applies: 50% Shield  

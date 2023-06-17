@@ -1,5 +1,5 @@
 # Slurp Juice
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SlurpJuice.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SlurpJuice.png)
 ## Stats
 * Type: Buff Potion  
 * Applies: 75% Shield  

@@ -1,5 +1,5 @@
 # Dragon's Breath Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/DragonsBreathShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/DragonsBreathShotgun.png)
 #
 * Type: Weapon  
 * Damage: 60 (Ranged)  
@@ -19,7 +19,7 @@ _"Fight fire with fire"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/6/67/Hellforge.png) [Hellforge](https://terraria.wiki.gg/wiki/Hellforge)
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
 ![](https://terraria.wiki.gg/images/d/dc/Hellstone_Bar.png) [Hellstone Bars](https://terraria.wiki.gg/wiki/Hellstone_Bar) (10)   
 ![](https://terraria.wiki.gg/images/2/2c/Bone.png) [Bones](https://terraria.wiki.gg/wiki/Bone) (15)   
 

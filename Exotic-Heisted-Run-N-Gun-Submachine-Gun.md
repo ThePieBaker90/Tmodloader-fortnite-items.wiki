@@ -1,5 +1,5 @@
 # Exotic Heisted Run N Gun Submachine Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedRunNGunSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedRunNGunSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 230 (Ranged)  
@@ -21,9 +21,9 @@ _"Hotwire's weapon of choice"_
 ### Crafting Station:   
 ![](https://calamitymod.wiki.gg/images/c/c0/Cosmic_Anvil.png)[Cosmic Anvil](https://calamitymod.wiki.gg/wiki/Cosmic_Anvil) 
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Items/CompactSMG.png) [Compact Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Compact-Submachine-Gun) (1)     
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SlapJuice.png) [Slap Juice](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Slap-Juice) (5)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/CompactSMG.png) [Compact Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Compact-Submachine-Gun) (1)     
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SlapJuice.png) [Slap Juice](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Slap-Juice) (5)   
 ![](https://calamitymod.wiki.gg/images/e/ea/Auric_Bar.gif) [Auric Bar](https://calamitymod.wiki.gg/wiki/Auric_Bar) (5)  
 
 ## Notes

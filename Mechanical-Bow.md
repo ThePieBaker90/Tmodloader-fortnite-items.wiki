@@ -1,5 +1,5 @@
 # Mechanical Bow
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MechanicalBow.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalBow.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 95 (Ranged)  
@@ -19,8 +19,8 @@ _"How Mechanical!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MechanicalParts.png) [Mechanical Parts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Mechanical-Parts) (5)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftBow.png) [Makeshift Bow](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Bow) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalParts.png) [Mechanical Parts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Mechanical-Parts) (5)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftBow.png) [Makeshift Bow](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Bow) (1)  
 
 
 ## Notes

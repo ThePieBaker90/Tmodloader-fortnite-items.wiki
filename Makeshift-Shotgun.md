@@ -1,5 +1,5 @@
 # Makeshift Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 2 (Ranged)  

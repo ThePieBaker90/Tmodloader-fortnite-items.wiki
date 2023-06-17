@@ -1,5 +1,5 @@
 # Pistol
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Pistol.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Pistol.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 5 (Ranged)  
@@ -18,7 +18,7 @@ _"Infests every part of the island"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/a/a8/Solidifier.png) [Solidifier](https://terraria.wiki.gg/wiki/Solidifier)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Pistol) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Pistol) (1)  
 ![](https://terraria.wiki.gg/images/3/3f/Gel.png) [Gel](https://terraria.wiki.gg/wiki/Gel) (99)
 
 ## Notes

@@ -1,5 +1,5 @@
 # Modified Burst Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedBurstAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedBurstAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 13 (Ranged)  
@@ -19,8 +19,8 @@ _"Gotta give them that L, with 1 to 7 shots at a time"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BurstAR.png) [Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Burst-Assault-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/BurstAR.png) [Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Burst-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
 * This is intended to be a pre-skeletron rifle that has a chance to have a higher dps than its unmodified counterpart

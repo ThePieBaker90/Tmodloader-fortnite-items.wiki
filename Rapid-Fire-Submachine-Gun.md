@@ -1,5 +1,5 @@
 # Rapid-Fire Submachine Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/RapidFireSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/RapidFireSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 8 (Ranged)  
@@ -19,7 +19,7 @@ _"Shadow standard issue SMG"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SMG.png) [Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Submachine-Gun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SMG.png) [Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Submachine-Gun) (1)  
 ![](https://terraria.wiki.gg/images/3/3f/Swiftness_Potion.png) [Swiftness Potion](https://terraria.wiki.gg/wiki/Swiftness_Potion) (5)  
 ![](https://terraria.wiki.gg/images/3/3f/Soul_of_Flight.gif) [Soul of Flight](https://terraria.wiki.gg/wiki/Soul_of_Flight) (10)  
 

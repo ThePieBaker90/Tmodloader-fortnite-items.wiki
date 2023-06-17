@@ -1,5 +1,5 @@
 # Primal Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PrimalShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PrimalShotgun.png)
 #
 * Type: Weapon  
 * Damage: 8 (Ranged)  
@@ -20,7 +20,7 @@ _"The island has grown wild, and so must you"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
 ![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (8)  
 ![](https://terraria.wiki.gg/images/b/b6/Stinger.png) [Stinger](https://terraria.wiki.gg/wiki/Stinger) (5)  
 ![](https://terraria.wiki.gg/images/6/61/Jungle_Spores.png) [Jungle Spores](https://terraria.wiki.gg/wiki/Jungle_Spores) (3)  

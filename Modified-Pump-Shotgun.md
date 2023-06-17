@@ -1,5 +1,5 @@
 # Modified Pump Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedPumpShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedPumpShotgun.png)
 #
 * Type: Weapon  
 * Damage: 24 (Ranged)  
@@ -19,8 +19,8 @@ _"I'm cracked! I'm cracked!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PumpShotgun.png) [Pump Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pump-Shotgun) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PumpShotgun.png) [Pump Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pump-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
 * This is intended to a higher skill but higher damage version of the unmodified pump shotgun

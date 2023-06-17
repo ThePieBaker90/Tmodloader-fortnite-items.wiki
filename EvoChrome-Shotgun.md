@@ -1,5 +1,5 @@
 # EvoChrome Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun1.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun2.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun3.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun4.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun5.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun1.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun2.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun3.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun4.png) ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun5.png)
 ## Weapon Stats (MK1|MK2|MK3|MK4|MK5)
 * Type: Weapon 
 * Damage: (50|52|54|56|58) (Ranged)  
@@ -20,19 +20,19 @@ _"Chrome will consume all"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### MK1 Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
 ![](https://terraria.wiki.gg/images/e/e0/Vortex_Fragment.png) [Vortex Fragment](https://terraria.wiki.gg/wiki/Vortex_Fragment) (10)
 ### MK2 Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun1.png) EvoChrome Shotgun MK1 (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun1.png) EvoChrome Shotgun MK1 (1)  
 ![](https://terraria.wiki.gg/images/b/b0/Nebula_Fragment.png) [Nebula Fragment](https://terraria.wiki.gg/wiki/Nebula_Fragment) (10) 
 ### MK3 Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun2.png) EvoChrome Shotgun MK2 (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun2.png) EvoChrome Shotgun MK2 (1)  
 ![](https://terraria.wiki.gg/images/e/ec/Stardust_Fragment.png) [Stardust Fragment](https://terraria.wiki.gg/wiki/Stardust_Fragment) (10) 
 ### MK4 Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun3.png) EvoChrome Shotgun MK3 (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun3.png) EvoChrome Shotgun MK3 (1)  
 ![](https://terraria.wiki.gg/images/2/26/Solar_Fragment.png) [Solar Fragment](https://terraria.wiki.gg/wiki/Solar_Fragment) (10)
 ### MK5 Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/EvoChromeShotgun4.png) EvoChrome Shotgun MK4 (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun4.png) EvoChrome Shotgun MK4 (1)  
 ![](https://terraria.wiki.gg/images/6/60/Luminite_Bar.png) [Luminite Bars](https://terraria.wiki.gg/wiki/Luminite_Bar) (10)    
 
 

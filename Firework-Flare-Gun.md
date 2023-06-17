@@ -1,5 +1,5 @@
 # Firework Flare Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/FireworkFlaregun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/FireworkFlaregun.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 60 (Ranged)  
@@ -19,7 +19,7 @@ _"Take them out with style"_
 ![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
 ![](https://terraria.wiki.gg/images/7/7f/Confetti_Gun.png) [Confetti Gun](https://terraria.wiki.gg/wiki/Confetti_Gun) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Flaregun.png) [Flare Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Flare-Gun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Flaregun.png) [Flare Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Flare-Gun) (1)  
 ![](https://terraria.wiki.gg/images/3/38/Sparkle_Slime_Balloon.png) [Sparkle Slime Balloon](https://terraria.wiki.gg/wiki/Sparkle_Slime_Balloon) (25) 
 
 ## Notes

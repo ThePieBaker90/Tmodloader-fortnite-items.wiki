@@ -1,5 +1,5 @@
 # Tactical Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/TacticalAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/TacticalAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 46 (Ranged)  

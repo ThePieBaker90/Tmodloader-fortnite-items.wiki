@@ -1,5 +1,5 @@
 # Hunting Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HuntingRifle.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HuntingRifle.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 125 (Ranged)  
@@ -38,8 +38,8 @@ _"For... Hunting... "_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedHuntingRifle.png) [Modified Hunting Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Hunting-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedHuntingRifle.png) [Modified Hunting Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Hunting-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 ## Notes
 * This is intended to be an post calamitas close rifle that is faster than other sniper rifles an has a high crit chance
 * Has 50 Armor Penetration

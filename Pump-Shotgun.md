@@ -1,5 +1,5 @@
 # Pump Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PumpShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PumpShotgun.png)
 #
 * Type: Weapon  
 * Damage: 23 (Ranged)  
@@ -22,8 +22,8 @@ _"He's cracked! He's cracked!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedPumpShotgun.png) [Modified Pump Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Pump-Shotgun) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedPumpShotgun.png) [Modified Pump Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Pump-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
 * This is intended to be a post skeletron shotgun that deals high damage and knockback at the cost of speed

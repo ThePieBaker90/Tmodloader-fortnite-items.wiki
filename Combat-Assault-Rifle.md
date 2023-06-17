@@ -1,5 +1,5 @@
 # Combat Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/CombatAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/CombatAR.png)
 ## Weapon Stats
 * Type: Weapon
 * Damage: 15 (Ranged)
@@ -20,7 +20,7 @@ _"Speed over power!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)   
 ![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bars](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
 ![](https://terraria.wiki.gg/images/8/80/Soul_of_Fright.png) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (1)  
 ![](https://terraria.wiki.gg/images/3/39/Soul_of_Might.png) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (1)  

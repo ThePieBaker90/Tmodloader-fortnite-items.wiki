@@ -1,5 +1,5 @@
 # Shockwave Hammer
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ShockwaveHammer.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ShockwaveHammer.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 735 (Melee)  

@@ -1,5 +1,5 @@
 # Tactical SMG
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/TacticalSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/TacticalSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 11 (Ranged)  
@@ -21,13 +21,13 @@ _"Looks a bit... different"_
 ### Ingredients:  
 ![](https://calamitymod.wiki.gg/images/a/a3/Blood_Sample.png) [Blood Sample](https://calamitymod.wiki.gg/wiki/Blood_Sample) (10) or ![](https://calamitymod.wiki.gg/images/8/86/Rotten_Matter.png) [Rotten Matter](https://calamitymod.wiki.gg/wiki/Rotten_Matter) (10)  
 ![](https://terraria.wiki.gg/images/c/ce/Crimtane_Bar.png) [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) (8) or ![](https://terraria.wiki.gg/images/6/67/Demonite_Bar.png) [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar) (8)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Items/MakeshiftSMG.png) [Makeshift Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Submachine-Gun) (1)     
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/MakeshiftSMG.png) [Makeshift Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Submachine-Gun) (1)     
 
 ## Recipe (If calamity is not installed)
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Items/MakeshiftSMG.png) [Makeshift Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Submachine-Gun) (1)    
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/MakeshiftSMG.png) [Makeshift Submachine Gun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Submachine-Gun) (1)    
 ![](https://terraria.wiki.gg/images/4/4e/Gold_Bar.png) [Gold Bar](https://terraria.wiki.gg/wiki/Gold_Bar) (12) or ![](https://terraria.wiki.gg/images/d/d2/Platinum_Bar.png) [Platinum Bar](https://terraria.wiki.gg/wiki/Platinum_Bar) (12)  
 ![](https://terraria.wiki.gg/images/a/aa/Ruler.png) [Ruler](https://terraria.wiki.gg/wiki/Ruler) (1)
 

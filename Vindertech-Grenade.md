@@ -1,5 +1,5 @@
 # Vindertech Grenade
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/VGrenade.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/VGrenade.png)
 #
 * Type: Weapon  
 * Damage: 100 (Ranged)  

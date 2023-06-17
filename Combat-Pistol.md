@@ -1,5 +1,5 @@
 # Combat Pistol
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/CombatPistol.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/CombatPistol.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 15 (Ranged)  
@@ -19,7 +19,7 @@ _"Hits Harder, Better, Faster, Stronger"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Pistol.png) [Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pistol) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Pistol.png) [Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pistol) (1)  
 ![](https://terraria.wiki.gg/images/2/2c/Bone.png) [Bone](https://terraria.wiki.gg/wiki/Bone) (10)  
 ![](https://terraria.wiki.gg/images/f/f4/Book_of_Skulls.png) [Book of Skulls](https://terraria.wiki.gg/wiki/Book_of_Skulls) (1)
 

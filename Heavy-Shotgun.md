@@ -1,5 +1,5 @@
 # Heavy Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HeavyShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HeavyShotgun.png)
 #
 * Type: Weapon  
 * Damage: 103 (Ranged)  

@@ -1,5 +1,5 @@
 # Makeshift Pistol
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftPistol.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftPistol.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 17 (Ranged)  

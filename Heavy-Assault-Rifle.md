@@ -1,5 +1,5 @@
 # Heavy Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HeavyAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HeavyAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 150 (Ranged)  
@@ -23,8 +23,8 @@ _"Hit em Hard!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedHeavyAR.png) [Modified Heavy Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Heavy-Assault-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedHeavyAR.png) [Modified Heavy Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Heavy-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 
 ## Notes

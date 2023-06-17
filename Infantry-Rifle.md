@@ -1,5 +1,5 @@
 # Infantry Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/InfantaryRifle.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/InfantaryRifle.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 29 (Ranged)  

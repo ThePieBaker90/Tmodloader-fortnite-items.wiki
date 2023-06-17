@@ -1,5 +1,5 @@
 # Primal Flame Arrow
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/FlameArrow.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/FlameArrow.png)
 ## Ammo Stats
 * Type: Ammo  
 * Damage: 11 (Ranged)  

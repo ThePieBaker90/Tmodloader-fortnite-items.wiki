@@ -1,5 +1,5 @@
 # Makeshift Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 8 (Ranged)  

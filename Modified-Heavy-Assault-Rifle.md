@@ -1,5 +1,5 @@
 # Modified Heavy Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedHeavyAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedHeavyAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 65 (Ranged)  
@@ -20,8 +20,8 @@ _"Hit em Faster than they can blink!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HeavyAR.png) [Heavy Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Heavy-Assault-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HeavyAR.png) [Heavy Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Heavy-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
 * This is intended a fast firing assault rifle that suffers from high spread

@@ -1,5 +1,5 @@
 # Vindertech Tactical Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/VTacticalShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/VTacticalShotgun.png)
 #
 * Type: Weapon  
 * Damage: 4 (Ranged)  
@@ -19,13 +19,13 @@ _"With you since the first loop"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
 ![](https://terraria.wiki.gg/images/c/ce/Crimtane_Bar.png) [Crimtane Bars](https://terraria.wiki.gg/wiki/Crimtane_Bar) (10) or ![](https://terraria.wiki.gg/images/6/67/Demonite_Bar.png) [Demonite Bars](https://terraria.wiki.gg/wiki/Demonite_Bar) (10)  
 ## Calamity Exclusive Recipe
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
 ![](https://calamitymod.wiki.gg/images/7/7b/Sea_Remains.png) [Sea Remains](https://calamitymod.wiki.gg/wiki/Sea_Remains) (3)
 
 ## Notes

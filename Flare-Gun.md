@@ -1,5 +1,5 @@
 # Flare Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Flaregun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Flaregun.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 30 (Ranged)  

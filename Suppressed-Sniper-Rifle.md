@@ -1,5 +1,5 @@
 # Suppressed Sniper Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SuppressedSniper.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SuppressedSniper.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 150 (Ranged)  
@@ -19,7 +19,7 @@ _"Strike from the shadows"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BoltActionSniper.png) [Bolt Action Sniper Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Submachine-Gun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/BoltActionSniper.png) [Bolt Action Sniper Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Submachine-Gun) (1)  
 ![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bar](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
 ![](https://terraria.wiki.gg/images/9/98/Soul_of_Sight.gif) [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight) (10)
 

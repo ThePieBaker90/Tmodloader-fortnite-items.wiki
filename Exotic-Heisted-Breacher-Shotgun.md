@@ -1,5 +1,5 @@
 # Exotic Heisted Breacher Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedBreacherShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedBreacherShotgun.png)
 #
 * Type: Weapon  
 * Damage: 103 (Ranged)  
@@ -19,8 +19,8 @@ _"Chaos Double Agent's weapon of choice"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HeavyShotgun.png) [Heavy Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Heavy-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HeavyShotgun.png) [Heavy Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Heavy-Shotgun) (1)  
 ![](https://terraria.wiki.gg/images/1/10/Explosives.png) [Explosives](https://terraria.wiki.gg/wiki/Explosives) (4)  
 
 ## Notes

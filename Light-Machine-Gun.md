@@ -1,5 +1,5 @@
 # Light Machine Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/LMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/LMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 75 (Ranged)  

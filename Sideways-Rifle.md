@@ -1,5 +1,5 @@
 # Sideways Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SidewaysRifle.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SidewaysRifle.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 100 (Ranged)  

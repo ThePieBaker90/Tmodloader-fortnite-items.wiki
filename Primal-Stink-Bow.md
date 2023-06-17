@@ -1,5 +1,5 @@
 # Primal Stink Bow
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PrimalStinkBow.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PrimalStinkBow.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 120 (Ranged)  
@@ -21,7 +21,7 @@ _"Like a long range stink grenade!"_
 ![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
 ![](https://terraria.wiki.gg/images/8/87/Toxic_Flask.png) [Toxic Flask](https://terraria.wiki.gg/wiki/Toxic_Flask) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PrimalBow.png) [Primal Bow](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Primal-Bow) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PrimalBow.png) [Primal Bow](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Primal-Bow) (1)  
 ![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (5)  
 
 ## Notes

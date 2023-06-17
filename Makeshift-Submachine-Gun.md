@@ -1,5 +1,5 @@
 # Makeshift Submachine Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 3 (Ranged)  

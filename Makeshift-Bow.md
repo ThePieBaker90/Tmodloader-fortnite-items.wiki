@@ -1,5 +1,5 @@
 # Makeshift Bow
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftBow.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftBow.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 20 (Ranged)  

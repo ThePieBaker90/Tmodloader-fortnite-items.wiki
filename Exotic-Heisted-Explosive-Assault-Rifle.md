@@ -1,5 +1,5 @@
 # Exotic Heisted Explosive Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedExplosiveAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedExplosiveAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 73 (Ranged)  
@@ -21,8 +21,8 @@ _"Cold Blooded Ace's weapon of choice"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/3/3d/Mythril_Anvil.png) [Mythril Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/d/dc/Orichalcum_Anvil.png) [Orichalcum Anvil](https://terraria.wiki.gg/wiki/Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/RedEyeAR.png) [Red-Eye Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Red-Eye-Assault-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/RedEyeAR.png) [Red-Eye Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Red-Eye-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
 ![](https://calamitymod.wiki.gg/images/f/f7/Perennial_Bar.png) [Perennial Bar](https://calamitymod.wiki.gg/wiki/Perennial_Bar) (6)
 
 ## Notes

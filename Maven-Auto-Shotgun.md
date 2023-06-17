@@ -1,5 +1,5 @@
 # Maven Auto Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MavenAutoShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MavenAutoShotgun.png)
 #
 * Type: Weapon  
 * Damage: 20 (Ranged)  
@@ -19,7 +19,7 @@ _"Daughter of the Tactical Shotgun"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
 ![](https://calamitymod.wiki.gg/images/b/b4/Corroded_Fossil.png) [Corroded Fossil](https://calamitymod.wiki.gg/wiki/Corroded_Fossil) (15)  
 ![](https://calamitymod.wiki.gg/images/2/21/Essence_of_Sunlight.png) [Essence of Sunlight](https://calamitymod.wiki.gg/wiki/Essence_of_Sunlight) (5)
 

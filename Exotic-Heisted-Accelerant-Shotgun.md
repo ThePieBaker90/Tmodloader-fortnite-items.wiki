@@ -1,5 +1,5 @@
 # Exotic Heisted Accelerant Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedAccelerantShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedAccelerantShotgun.png)
 #
 * Type: Weapon  
 * Damage: 120 (Ranged)  
@@ -19,8 +19,8 @@ _"Goldie's Weapon of Choice"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator) 
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Items/MavenAutoShotgun.png) [Maven Auto Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Maven-Auto-Shotgun) (1)     
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/MavenAutoShotgun.png) [Maven Auto Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Maven-Auto-Shotgun) (1)     
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
 ![](https://calamitymod.wiki.gg/images/0/01/Phantoplasm.gif) [Phantoplasm](https://calamitymod.wiki.gg/wiki/Phantoplasm) (10)  
 ![](https://calamitymod.wiki.gg/images/f/f4/Ruinous_Soul.gif) [Ruinous Soul](https://calamitymod.wiki.gg/wiki/Ruinous_Soul) (4)
 

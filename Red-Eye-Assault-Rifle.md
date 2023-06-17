@@ -1,5 +1,5 @@
 # Red-Eye Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/RedEyeAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/RedEyeAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 73 (Ranged)  
@@ -20,7 +20,7 @@ _"Directions: Place red dot on enemy, shoot gun."_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1)  
 ![](https://calamitymod.wiki.gg/images/f/f8/Cryonic_Bar.png) [Cryonic Bar](https://calamitymod.wiki.gg/wiki/Cryonic_Bar) (6)
 

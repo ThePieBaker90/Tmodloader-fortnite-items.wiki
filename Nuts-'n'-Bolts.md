@@ -1,5 +1,5 @@
 # Nuts 'n' Bolts
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png)  
 ## Stats
 * Type: Material  
 * Tooltip:   

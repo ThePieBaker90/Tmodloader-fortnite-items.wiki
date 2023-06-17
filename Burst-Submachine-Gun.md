@@ -1,5 +1,5 @@
 # Burst Submachine Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BurstSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/BurstSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 4 (Ranged)  

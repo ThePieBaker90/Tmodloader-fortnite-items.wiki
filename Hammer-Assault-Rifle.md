@@ -1,5 +1,5 @@
 # Hammer Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HammerAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HammerAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 25 (Ranged)  
@@ -21,7 +21,7 @@ _"Drop the Hammer"_
 ![](https://terraria.wiki.gg/images/6/67/Hellforge.png) [Hellforge](https://terraria.wiki.gg/wiki/Hellforge)  
 ### Ingredients:  
 ![](https://terraria.wiki.gg/images/d/dc/Hellstone_Bar.png) [Hellstone Bar](https://terraria.wiki.gg/wiki/Hellstone_Bar) (15)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/2/2c/Bone.png) [Bone](https://terraria.wiki.gg/wiki/Bone) (15)    
 
 ## Notes

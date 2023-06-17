@@ -1,5 +1,5 @@
 # MK-Seven Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/MK7AR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MK7AR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 33 (Ranged)  

@@ -1,5 +1,5 @@
 # Heavy Sniper Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/HeavySniper.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HeavySniper.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 550 (Ranged)  

@@ -1,5 +1,5 @@
 # Exotic Essence
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png)  
 ## Stats
 * Type: Material  
 * Tooltip:   

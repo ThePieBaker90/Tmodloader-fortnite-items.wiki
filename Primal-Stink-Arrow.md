@@ -1,5 +1,5 @@
 # Primal Stink Arrow
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/StinkArrow.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/StinkArrow.png)
 ## Ammo Stats
 * Type: Ammo  
 * Damage: 16 (Ranged)  

@@ -1,5 +1,5 @@
 # Minigun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Minigun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Minigun.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 5 (Ranged)  

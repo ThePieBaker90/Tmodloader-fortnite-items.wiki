@@ -1,5 +1,5 @@
 # Copper Bullet
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/CopperBullet.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/CopperBullet.png)
 ## Ammo Stats
 * Type: Ammo  
 * Damage: 1 (Ranged)  

@@ -1,5 +1,5 @@
 # Thermal Scoped Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ThermalScopedAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ThermalScopedAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 140 (Ranged)  
@@ -20,7 +20,7 @@ _"Gotta get that W, in thermal vision"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ScopedAR.png) [Scoped Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Scoped-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ScopedAR.png) [Scoped Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Scoped-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/6/60/Luminite_Bar.png) [Luminite Bar](https://terraria.wiki.gg/wiki/Luminite_Bar) (12)  
 ![](https://terraria.wiki.gg/images/e/e0/Vortex_Fragment.png) [Vortex Fragment](https://terraria.wiki.gg/wiki/Vortex_Fragment) (10)
 

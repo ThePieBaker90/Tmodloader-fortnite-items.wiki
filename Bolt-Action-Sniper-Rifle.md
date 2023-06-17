@@ -1,5 +1,5 @@
 # Bolt Action Sniper Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BoltActionSniper.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/BoltActionSniper.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 80 (Ranged)  

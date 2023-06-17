@@ -1,5 +1,5 @@
 # Striker Burst Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/StrikerBurstAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/StrikerBurstAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 55 (Ranged)  
@@ -19,7 +19,7 @@ _"Bounce back at em!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/BurstAR.png) [Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Burst-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/BurstAR.png) [Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Burst-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/3/3c/Spooky_Wood.png) [Spooky Wood](https://terraria.wiki.gg/wiki/Spooky_Wood) (300)
 
 ## Notes

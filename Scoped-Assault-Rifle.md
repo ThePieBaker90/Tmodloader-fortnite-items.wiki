@@ -1,5 +1,5 @@
 # Scoped Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ScopedAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ScopedAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 85 (Ranged)  
@@ -20,7 +20,7 @@ _"Gotta get that W, from a range"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/3/33/Autohammer.png) [Autohammer](https://terraria.wiki.gg/wiki/Autohammer)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SilencedScar.png) [Suppressed Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Suppressed-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SilencedScar.png) [Suppressed Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Suppressed-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/6/63/Shroomite_Bar.png) [Shroomite Bar](https://terraria.wiki.gg/wiki/Shroomite_Bar) (10)  
 ![](https://terraria.wiki.gg/images/3/3a/Sniper_Scope.png) [Sniper Scope](https://terraria.wiki.gg/wiki/Sniper_Scope) (1)
 

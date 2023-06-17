@@ -1,5 +1,5 @@
 # Drum Gun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/DrumGun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/DrumGun.png)
 ## Weapon Stats
 * Type: Weapon
 * Damage: 13 (Ranged)

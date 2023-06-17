@@ -1,5 +1,5 @@
 # Exotic Heisted Blink Mag SMG
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticHeistedBlinkMagSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedBlinkMagSMG.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 33 (Ranged)  
@@ -21,8 +21,8 @@ _"Double Agent Hush's weapon of choice"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator) 
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Items/TwinMagSMG.png) [Twin Mag SMG](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Twin-Mag-SMG) (1)     
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/TwinMagSMG.png) [Twin Mag SMG](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Twin-Mag-SMG) (1)     
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
 ![](https://calamitymod.wiki.gg/images/8/80/Astral_Bar.gif) [Astral Bar](https://calamitymod.wiki.gg/wiki/Astral_Bar) (5)  
 
 ## Notes

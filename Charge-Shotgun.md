@@ -1,5 +1,5 @@
 # Charge Shotgun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChargeShotgun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ChargeShotgun.png)
 #
 * Type: Weapon  
 * Damage: 300 (Ranged)  

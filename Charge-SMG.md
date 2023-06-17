@@ -1,5 +1,5 @@
 # Charge SMG
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChargeSMG.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ChargeSMG.png)
 #
 * Type: Weapon  
 * Damage: 12 (Ranged)  

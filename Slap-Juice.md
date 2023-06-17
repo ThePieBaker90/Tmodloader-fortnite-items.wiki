@@ -1,5 +1,5 @@
 # Slap Juice
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SlapJuice.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SlapJuice.png)
 ## Stats
 * Type: Buff Potion  
 * Applies: Slapped Up!  

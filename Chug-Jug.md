@@ -1,5 +1,5 @@
 # Chug Jug
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ChugJug.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ChugJug.png)
 ## Stats
 * Type: Buff Potion  
 * Heals: 400 Health  

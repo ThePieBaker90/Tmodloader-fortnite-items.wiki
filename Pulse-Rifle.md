@@ -1,5 +1,5 @@
 # Pulse Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/PulseRifle.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PulseRifle.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 75 (Magic)  

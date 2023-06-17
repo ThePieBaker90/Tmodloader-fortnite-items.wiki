@@ -1,5 +1,5 @@
 # Ranger Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/RangerAR.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/RangerAR.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 28 (Ranged)  

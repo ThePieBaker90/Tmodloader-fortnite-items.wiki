@@ -1,5 +1,5 @@
 # Sideways Minigun
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/SidewaysMinigun.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/SidewaysMinigun.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 5 (Ranged)  

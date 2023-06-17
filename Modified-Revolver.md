@@ -1,5 +1,5 @@
 # Modified Revolver
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedRevolver.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedRevolver.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 54 (Ranged)  
@@ -19,8 +19,8 @@ _"A staple of revolver gods"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Revolver.png) [Revolver](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Revolver) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1) 
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Revolver.png) [Revolver](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Revolver) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1) 
 
 ## Notes
 * This is intended to be an early hardmode pistol that is more effective at close range than its unmodified counterpart

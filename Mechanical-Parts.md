@@ -9,8 +9,8 @@ _Used to craft mechanical weapons_
 * Research: 20 Required  
 
 ## Dropped By
-![](https://terraria.wiki.gg/images/d/d9/Frankenstein.png) [Frankenstein](https://terraria.wiki.gg/wiki/Frankenstein) (10%)  
-![](https://terraria.wiki.gg/images/e/e8/Fritz.png) [Fritz](https://terraria.wiki.gg/wiki/Fritz) (10%)  
+![](https://terraria.wiki.gg/images/d/d9/Frankenstein.png) [Frankenstein](https://terraria.wiki.gg/wiki/Frankenstein) (3.33%)  
+![](https://terraria.wiki.gg/images/e/e8/Fritz.png) [Fritz](https://terraria.wiki.gg/wiki/Fritz) (3.33%)  
 
 ## Notes
 * This is intended to be a material for the mechanical bow

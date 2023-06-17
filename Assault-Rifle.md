@@ -1,5 +1,5 @@
 # Assault Rifle
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/Scar.png)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Scar.png)
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 11 (Ranged)  
@@ -28,8 +28,8 @@ OR
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/1/17/Tinkerer%27s_Workshop.png)[Tinkerer's Workshop](https://terraria.wiki.gg/wiki/Tinkerer%27s_Workshop)  
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/ModifiedAR.png) [Modified Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Assault-Rifle) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Items/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ModifiedAR.png) [Modified Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Modified-Assault-Rifle) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
 * This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 

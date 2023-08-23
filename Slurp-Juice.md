@@ -29,5 +29,4 @@ _"The Original Slurp! Product"_
 
 ## Notes
 * This is intended to be an upgraded defense potion
-* The use time is there to be accurate to Fortnite
 

@@ -28,5 +28,4 @@ _"Get Slapped Up with Slap Juice!"_
 ![](https://calamitymod.wiki.gg/images/4/49/Blood_Orb.png) [Blood Orb](https://calamitymod.wiki.gg/wiki/Blood_Orb) (10)
 ## Notes
 * This is intended to be an upgraded swiftness potion
-* The use time is there to be accurate to Fortnite
 

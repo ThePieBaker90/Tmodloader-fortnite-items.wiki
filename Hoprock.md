@@ -1,5 +1,5 @@
-# Chug Jug
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ChugJug.png)
+# Hoprock
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HopRock.png)
 ## Stats
 * Type: Consumable  
 * Applies: Otherworldly Gravity  

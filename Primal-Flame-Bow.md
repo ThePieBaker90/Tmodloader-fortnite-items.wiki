@@ -22,7 +22,7 @@ _"Like a long range firefly jar!"_
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/PrimalBow.png) [Primal Bow](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Primal-Bow) (1)  
 ![](https://calamitymod.wiki.gg/images/7/7c/Essence_of_Chaos.png) [Essence of Chaos](https://calamitymod.wiki.gg/wiki/Essence_of_Chaos) (4)  
-![](https://calamitymod.wiki.gg/images/0/03/Unholy_Core.png) [Essence of Chaos](https://calamitymod.wiki.gg/wiki/Unholy_Core) (5)  
+![](https://calamitymod.wiki.gg/images/0/03/Unholy_Core.png) [Unholy Core](https://calamitymod.wiki.gg/wiki/Unholy_Core) (5)  
 ![](https://calamitymod.wiki.gg/images/5/5e/Brimlance.png) [Brimlance](https://calamitymod.wiki.gg/wiki/Brimlance) (1) or ![](https://calamitymod.wiki.gg/images/a/a3/Seething_Discharge.png) [Seething Discharge](https://calamitymod.wiki.gg/wiki/Seething_Discharge) (1) or ![](https://calamitymod.wiki.gg/images/0/03/Dormant_Brimseeker.png) [Dormant Brimseeker](https://calamitymod.wiki.gg/wiki/Dormant_Brimseeker) (1)
 
 

@@ -16,5 +16,6 @@ _"Crystaline floatiness from another reality"_
 ![](https://terraria.wiki.gg/images/a/a1/Meteor_Head.png) [Meteor Head](https://terraria.wiki.gg/wiki/Meteor_Head), drops 1 (50%)
 
 ## Notes
+This is intended to increase early game mobility during boss fights or when adventuring
 
 

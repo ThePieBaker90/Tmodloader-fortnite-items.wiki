@@ -3,7 +3,7 @@
 ## Weapon Stats
 * Type: Weapon  
 * Damage: 223 (Ranged)  
-* Knockback: 0.1  
+* Knockback: 3  
 * Critical Chance: 4%  
 * Use Time: 12  
 * Velocity: 15  

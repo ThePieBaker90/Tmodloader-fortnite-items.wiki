@@ -21,7 +21,7 @@ _"To space!!"_
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator) 
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/DualPistols.png) [Dual Barrel Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Dual-Barrel-Pistol) (1)  
-![](https://calamitymod.wiki.gg/images/2/2b/Infected_Armor_Plating.png) [Cosmilite Bar](https://calamitymod.wiki.gg/wiki/Cosmilite_Bar) (8)  
+![](https://calamitymod.wiki.gg/images/4/41/Cosmilite_Bar.gif) [Cosmilite Bar](https://calamitymod.wiki.gg/wiki/Cosmilite_Bar) (8)  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/HopRock.png) [Hoprock](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Hoprock) (10)  
 

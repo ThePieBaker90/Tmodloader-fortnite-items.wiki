@@ -32,7 +32,7 @@ _"The gun with many names"_
 ![](https://calamitymod.wiki.gg/images/3/3f/Reaper_Tooth.png) [Reaper Tooth](https://calamitymod.wiki.gg/wiki/Reaper_Tooth) (5)  
 ![](https://calamitymod.wiki.gg/images/f/f2/Depth_Cells.png) [Depth Cells](https://calamitymod.wiki.gg/wiki/Depth_Cells) (15)  
 
-## Non-Calamity Exclusive Drop
+## Dropped By (If calamity is not installed)
 ![](https://terraria.wiki.gg/images/a/a0/Map_Icon_Martian_Saucer.png) [Martian Saucer](https://terraria.wiki.gg/wiki/Martian_Saucer) (33.33%)
 
 ## Notes

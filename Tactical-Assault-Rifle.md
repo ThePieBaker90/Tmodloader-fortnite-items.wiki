@@ -21,4 +21,4 @@ _"Standard issue I.O. guard rifle"_
 
 ## Notes
 * This is intended to be an accurate and fast assault rifle that deals a moderate amount of damage each shot
-* Had 10 Armor penetration
+* Has 10 Armor penetration

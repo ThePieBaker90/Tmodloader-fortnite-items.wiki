@@ -34,4 +34,4 @@ _"Looks a bit... different"_
 ## Notes
 * This is intended to be an early prehardmode smg that (within calamity) is has a longer range than the shadow thrower but a shorter range than the eviscerator
 * Has up to 4 Degrees of spread
-* In Fortnite, this weapon shares its model with the makeshift smg. due to this the texture is that of the original smg texture aka the [thrasher](https://fortnite.fandom.com/wiki/Thrasher_Schematic) as called in save the world mode
+* In Fortnite, this weapon shares its model with the makeshift smg. Because of this, the texture is that of the original smg texture aka the [thrasher](https://fortnite.fandom.com/wiki/Thrasher_Schematic) as called in save the world mode

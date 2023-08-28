@@ -8,6 +8,7 @@
 * Use Time: 10  
 * Velocity: 15  
 * Tooltip:  
+_25% chance to not use ammo_  
 _"Infests every part of the island"_  
 * Rarity: Blue  
 * Sell: 5 Silver  

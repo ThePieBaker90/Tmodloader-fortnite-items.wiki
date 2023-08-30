@@ -24,4 +24,6 @@ _"Slap a scope on it!"_
 
 ## Notes
 * This is intended to be a post golem revolver with a slow firing rate but high damage
+* Has the ability to scope
+
 

@@ -27,4 +27,5 @@ _"Gotta get that W, in thermal vision"_
 ## Notes
 * This is intended to be a post moon-lord direct upgrade to the scoped assault rifle
 * Has 70 Armor Penetration
-
+* Has the ability to scope
+* Grants the holder the ![](https://terraria.wiki.gg/images/4/4b/Hunter.png) [Hunter](https://terraria.wiki.gg/wiki/Buffs) Buff

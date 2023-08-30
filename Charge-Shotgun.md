@@ -20,7 +20,8 @@ _"Get ready for the pain train!"_
 ![](https://terraria.wiki.gg/images/9/9e/Arms_Dealer.png) [Arms Dealer](https://terraria.wiki.gg/wiki/Arms_Dealer) once duke fishron has been defeated (25 Gold)  
 
 ## Notes
-* This is intended to be a post duke fishron shotgun that deals high damage at the cost of charge time  
+* This is intended to be a post duke fishron shotgun that deals high damage at the cost of charge time 
+* It takes 40 ticks to charge to the next "charge level" 
 * Has up to 10 Degrees of spread
 * Charging increases the amount of projectiles fired, starting at 1 and hitting a maximum of 7
 * Stated velocity is inaccurate to the bullet speed

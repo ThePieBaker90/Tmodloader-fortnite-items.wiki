@@ -10,7 +10,7 @@
 * Tooltip:   
 _A marksman rifle with solid damage and a solid fire rate_  
 _"Scope out the competition"_  
-* Rarity: Yellow  
+* Rarity: Blue  
 * Sell: 7 Gold
 * Research: 1 Required  
 * Uses Ammo: Bullets   

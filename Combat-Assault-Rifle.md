@@ -22,9 +22,9 @@ _"Speed over power!"_
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)   
 ![](https://terraria.wiki.gg/images/d/d9/Hallowed_Bar.png) [Hallowed Bars](https://terraria.wiki.gg/wiki/Hallowed_Bar) (12)  
-![](https://terraria.wiki.gg/images/8/80/Soul_of_Fright.png) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (1)  
-![](https://terraria.wiki.gg/images/3/39/Soul_of_Might.png) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (1)  
-![](https://terraria.wiki.gg/images/0/0f/Soul_of_Sight.png) [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight) (1)  
+![](https://terraria.wiki.gg/images/a/ad/Soul_of_Fright.gif) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (1)  
+![](https://terraria.wiki.gg/images/4/44/Soul_of_Might.gif) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (1)  
+![](https://terraria.wiki.gg/images/9/98/Soul_of_Sight.gif) [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight) (1)  
 
 ## Notes
 * This is intended to be a post mech gun with a fast firing rate but low damage  

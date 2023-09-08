@@ -2,8 +2,6 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalParts.png)  
 ## Stats
 * Type: Material  
-* Tooltip:   
-_Used to craft mechanical weapons_  
 * Rarity: Pink  
 * Sell: 10 Silver  
 * Research: 20 Required  
@@ -13,5 +11,5 @@ _Used to craft mechanical weapons_
 ![](https://terraria.wiki.gg/images/e/e8/Fritz.png) [Fritz](https://terraria.wiki.gg/wiki/Fritz) (3.33%)  
 
 ## Notes
-* This is intended to be a material for the mechanical bow
+* This is intended to be a post solar eclipse drop used to craft certain weapons
 

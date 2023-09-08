@@ -29,7 +29,7 @@ _"Daughter of the Tactical Shotgun"_
 ![](https://terraria.wiki.gg/images/c/c3/Iron_Anvil.png)[Iron Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils) or ![](https://terraria.wiki.gg/images/3/32/Lead_Anvil.png)[Lead Anvil](https://terraria.wiki.gg/wiki/Pre-Hardmode_Anvils)  
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalParts.png) [Mechanical Parts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Mechanical-Parts) (5)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalParts.png) [Sleek Mechanical Parts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Sleek-Mechanical-Parts) (5)  
 ![](https://terraria.wiki.gg/images/e/ef/Adamantite_Bar.png)[Adamantite Bar](https://terraria.wiki.gg/wiki/Adamantite_Bar) or ![](https://terraria.wiki.gg/images/9/94/Titanium_Bar.png)[Titanium Bar](https://terraria.wiki.gg/wiki/Titanium_Bar)  
 
 ## Notes

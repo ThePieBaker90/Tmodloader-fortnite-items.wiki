@@ -1,4 +1,4 @@
-# Mechanical Parts
+# Sleek Mechanical Parts
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MechanicalParts.png)  
 ## Stats
 * Type: Material  

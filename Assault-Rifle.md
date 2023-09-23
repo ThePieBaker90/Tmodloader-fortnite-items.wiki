@@ -34,3 +34,4 @@ OR
 ## Notes
 * This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 
 * Is referred to as "Scar" internally
+* Recipe was changed in 3.13, this page has not yet been updated to reflect those changes!

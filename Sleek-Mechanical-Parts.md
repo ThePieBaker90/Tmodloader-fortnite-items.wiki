@@ -3,7 +3,7 @@
 ## Stats
 * Type: Material  
 * Rarity: Pink  
-* Sell: 10 Silver  
+* Sell: 1 Gold  
 * Research: 20 Required  
 
 ## Dropped By

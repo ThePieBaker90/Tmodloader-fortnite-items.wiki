@@ -21,7 +21,7 @@ _"Gotta get that W"_
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftAR.png) [Makeshift Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Assault-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/4/4e/Gold_Bar.png) [Gold Bar](https://terraria.wiki.gg/wiki/Gold_Bar) (12) or ![](https://terraria.wiki.gg/images/d/d2/Platinum_Bar.png) [Platinum Bar](https://terraria.wiki.gg/wiki/Platinum_Bar) (12)  
-![](https://terraria.wiki.gg/images/d/d9/Spiky_Ball.png) [Spiky Ball](https://terraria.wiki.gg/wiki/Spiky_Ball) (25)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/RustyMechanicalParts.png) [Rusty Mechanical Parts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Rusty-Mechanical-Parts) (5)
 
 OR  
 

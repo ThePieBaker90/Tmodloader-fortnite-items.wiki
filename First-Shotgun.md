@@ -20,4 +20,4 @@ Items marked with shotgun in their tooltip (which means they have the shotgun da
 ![](https://terraria.wiki.gg/images/c/c6/Stopwatch.png) [Stopwatch](https://terraria.wiki.gg/wiki/Stopwatch) (5)
 
 ## Notes
-* This is intended to allow for a burst of damage when starting fights with shotguns
+* This is intended to allow for a burst of high damage when starting fights with shotguns

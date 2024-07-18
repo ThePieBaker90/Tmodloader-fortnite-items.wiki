@@ -6,7 +6,7 @@
 * Knockback: 2  
 * Critical Chance: 14%  
 * Use Time: 24  
-* Velocity: 30   
+* Velocity: 9   
 * Tooltip:   
 _A marksman rifle with solid damage and a solid fire rate_  
 _"Scope out the competition"_  

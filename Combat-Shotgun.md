@@ -6,7 +6,7 @@
 * Knockback: 0.1  
 * Critical Chance: 6%  
 * Use Time: 40  
-* Velocity: 100  
+* Velocity: 16  
 * Tooltip:   
 _A longer range shotgun that penetrates armor_    
 _"Looks like someone needs a better gaming chair"_  

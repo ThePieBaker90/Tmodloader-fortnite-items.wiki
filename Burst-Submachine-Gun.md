@@ -22,5 +22,4 @@ _"The Future is Yours"_
 ## Notes
 * This is intended to be an early game version of the UZI with a 4 shot burst   
 * The Burst Submachine Gun fires four shots, each one with a delay of 4 ticks, for a total of 16 ticks. The delay between one burst and the next is 14 ticks. One complete use of the weapon (including the delay) takes 30 ticks.  
-* Has 3 Armor Penetration
 * Has up to 9 Degrees of Spread

@@ -6,7 +6,7 @@
 * Knockback: 0.1
 * Critical Chance: 4%
 * Use Time: 5
-* Velocity: 70
+* Velocity: 14
 * Tooltip:  
 _60% chance to not consume ammo_   
 _Turns musket balls into high velocity bullets_  
@@ -28,5 +28,4 @@ _"Speed over power!"_
 
 ## Notes
 * This is intended to be a post mech gun with a fast firing rate but low damage  
-* Has 10 Armor Penetration
 * Has up to 2 Degrees of spread

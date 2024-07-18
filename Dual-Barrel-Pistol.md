@@ -2,25 +2,18 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/DualPistols.png)
 ## Weapon Stats
 * Type: Weapon  
+* Damage: 57 (Ranged) 
+* Sell: 5 Gold  
 * Knockback: 3  
 * Critical Chance: 4%  
 * Use Time: 12  
-* Velocity: 15  
+* Velocity: 7  
 * Tooltip:  
 _33% chance to not use ammo_  
 _"It's a shame you can't just hold two pistols at once"_  
 * Rarity: Yellow  
 * Research: 1 Required  
 * Ammo Used: Bullets   
-
-
-## Weapon Stat Changes
-### Calamity is Installed:
-* Damage: 223 (Ranged)  
-* Sell: 12 Gold  
-### Calamity is not Installed:
-* Damage: 57 (Ranged) 
-* Sell: 5 Gold  
 
 ## Dropped By
 ![](https://terraria.wiki.gg/images/5/59/Dreadnautilus.png) [Dreadnautilus](https://terraria.wiki.gg/wiki/Dreadnautilus) (50%)

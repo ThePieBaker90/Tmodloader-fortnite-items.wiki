@@ -24,7 +24,7 @@ _"Looks like someone needs a better gaming chair"_
 
 ## Notes
 * This is intended to be an early hardmode shotgun with high armor penetration and range 
-* Has 60 Armor Penetration  
+* Has 30 Armor Penetration  
 * Has up to 4 Degrees of spread
 * Each pellet has up to 0.2 deviation in its velocity
 * Fires 3 Pellets

@@ -6,7 +6,7 @@
 * Knockback: 2  
 * Critical Chance: 14%  
 * Use Time: 90  
-* Velocity: 200  
+* Velocity: 16  
 * Tooltip:   
 _Turns musket balls into high velocity bullets_   
 _"Hit 'em where they can't reach you"_  

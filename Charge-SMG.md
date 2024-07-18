@@ -21,7 +21,6 @@ _"The New Spray and Pray"_
 
 ## Notes
 * This is intended to be a post plantera, pre golem smg with long uptime yet long downtime aswell   
-* The Charge SMG fires 32 shots, each one with a delay of 2 ticks, for a total of 64 ticks. The delay between one burst and the next is 55 ticks. One complete use of the weapon (including the delay) takes 119 ticks.  
-* Has 3 Armor Penetration  
+* The Charge SMG fires 32 shots, each one with a delay of 2 ticks, for a total of 64 ticks. The delay between one burst and the next is 55 ticks. One complete use of the weapon (including the delay) takes 119 ticks.    
 * Each shot in the burst uses ammo, as opposed to only the first shot like other burst weapons (ex: [Burst Assault Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Burst-Assault-Rifle))
 * Has up to 8 Degrees of spread

@@ -25,4 +25,5 @@ _"Strike like a nondescript snake"_
 ## Notes
 * Intended to be a medium damage weapon , with medium knockback and a fast use time (for a DMR).
 * Useful for sustained damage on distant enemies, less useful with groups or close enemies.
+* Has 5 armor penetration.
 * Has the ability to scope

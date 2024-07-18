@@ -28,6 +28,3 @@ _"It's back for round Two!"_
 * This is intended to be a post queen bee upgrade to the minishark
 * Has up to 8 Degrees of spread
 
-## Trivia
-* Has a redundant piece of code specifying 0 armor penetration
-* In Fortnite this weapon is classified as an Assault Rifle even though it is more similar to a SMG

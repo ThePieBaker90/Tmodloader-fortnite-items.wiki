@@ -6,7 +6,7 @@
 * Knockback: 0.1  
 * Critical Chance: 4%  
 * Use Time: 9  
-* Velocity: 15  
+* Velocity: 5  
 * Tooltip:  
 _Has a chance to fire 2 bullets_  
 _"Hits Harder, Better, Faster, Stronger"_  

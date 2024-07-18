@@ -24,4 +24,4 @@ _"Hit 'em where they can't reach you"_
 
 ## Notes
 * This is intended to be an early sniper rifle that gives a use to black lens in the early game and excels at taking out single targets  
-* Has 30 Armor Penetration
+* Has 10 Armor Penetration

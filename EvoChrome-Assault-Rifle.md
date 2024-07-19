@@ -38,7 +38,7 @@ _"Chrome runs rampant"_
 ## Notes
 * This is intended to be a lunar events burst Assault Rifle that grows in power throughout the event
 * The EvoChrome Assault Rifle fires (2|3|4|5|6) shots, each one with a delay of 2 ticks, for a total of (4|6|8|10|12) ticks. The delay between one burst and the next is (30|25|20|15|10) ticks. One complete use of the weapon (including the delay) takes (34|31|28|25|22) ticks.  
-* Has up to (2|1|0.5|0.25|0.125) Degrees of spread
+* Has up to (3|2|1|1|1) Degrees of spread
 
 ## Trivia
 * This is one of two weapons to have multiple versions (The other being the [EvoChrome Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/EvoChrome-Shotgun))

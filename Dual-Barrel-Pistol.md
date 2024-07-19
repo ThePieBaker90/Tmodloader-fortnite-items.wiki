@@ -18,7 +18,7 @@ _"It's a shame you can't just hold two pistols at once"_
 ## Dropped By
 ![](https://terraria.wiki.gg/images/5/59/Dreadnautilus.png) [Dreadnautilus](https://terraria.wiki.gg/wiki/Dreadnautilus) (50%)
 ## Notes
-* This is intended to be a burst pistol
+* This weapon serves a purpose as a burst pistol for players with pistol buffs and adds a reason a ranged player may want to kill the dreadnautilus
 * The Dual Barrel Pistol fires two shots, each one with a delay of 6 ticks, for a total of 12 ticks. The delay between one burst and the next is 12 ticks. One complete use of the weapon (including the delay) takes 24 ticks.  
 * Is referred to as "DualPistols" internally
 

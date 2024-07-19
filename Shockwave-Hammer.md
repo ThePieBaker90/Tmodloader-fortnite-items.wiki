@@ -7,7 +7,8 @@
 * Critical Chance: 100%  
 * Use Time: 40   
 * Tooltip:  
-_Has a high knockback and damage but does not fire a projectile_  
+_Has a high knockback and damage but does not fire a projectile_ 
+_Allows the user to launch upwards on alt use_  
 _"Personal Defense of the Ageless Champion"_  
 * Rarity: Turquoise  
 * Sell: 24 Gold  
@@ -32,5 +33,6 @@ _"Personal Defense of the Ageless Champion"_
 
 ## Notes
 * This is intended to be a late game, true melee weapon that has insane damage and knock back but requires the user to get up close and personal with their adversary. 
+* Alt use will launch the player upwards after a short delay
 * Has 100 Armor Penetration 
 

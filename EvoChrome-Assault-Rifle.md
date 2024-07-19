@@ -6,9 +6,9 @@
 * Knockback: 0.2  
 * Critical Chance: 4%  
 * Use Time: (4|6|8|10|12)  
-* Velocity: 70  
+* Velocity: 8  
 * Tooltip:   
-_An assault rifle that is upgraded throughout the lunar events!_  
+_An assault rifle that is upgraded throughout the lunar events_  
 _Shoots in a_ (2|3|4|5|6) _bullet burst_   
 _"Chrome runs rampant"_  
 * Rarity: Cyan  
@@ -38,7 +38,6 @@ _"Chrome runs rampant"_
 ## Notes
 * This is intended to be a lunar events burst Assault Rifle that grows in power throughout the event
 * The EvoChrome Assault Rifle fires (2|3|4|5|6) shots, each one with a delay of 2 ticks, for a total of (4|6|8|10|12) ticks. The delay between one burst and the next is (30|25|20|15|10) ticks. One complete use of the weapon (including the delay) takes (34|31|28|25|22) ticks.  
-* Has 30 Armor Penetration
 * Has up to (2|1|0.5|0.25|0.125) Degrees of spread
 
 ## Trivia

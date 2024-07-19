@@ -32,6 +32,6 @@ OR
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/NutsnBolts.png) [Nuts 'n' Bolts](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Nuts-'n'-Bolts) (1)  
 
 ## Notes
-* This is intended to be an alternative to the Undertaker / Musket that fires quicker but deals less damage. 
+* This is intended to be an alternative to the Undertaker / Musket that fires faster but deals less damage. 
 * Is referred to as "Scar" internally
 * Recipe was changed in 3.13, this page has not yet been updated to reflect those changes!

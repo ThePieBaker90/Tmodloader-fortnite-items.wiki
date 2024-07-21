@@ -6,7 +6,7 @@
 * Knockback: 0.2  
 * Critical Chance: 6%  
 * Use Time: 40
-* Velocity: 100  
+* Velocity: 6  
 * Tooltip:   
 _A shotgun that is upgraded throughout the lunar events!_  
 _Fires (4|5|6|7|8) Bullets_   

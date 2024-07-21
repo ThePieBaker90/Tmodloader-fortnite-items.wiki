@@ -9,6 +9,6 @@ _Can be used to make and upgrade evochrome weapons_
 * Research: 20 Required  
 
 ## Dropped By
-All [Enemies during the Lunar Events](https://terraria.wiki.gg/wiki/Lunar_Events)
+All [Enemies during the Lunar Events](https://terraria.wiki.gg/wiki/Lunar_Events) (1/30)
 
 

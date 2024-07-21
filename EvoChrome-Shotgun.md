@@ -21,19 +21,19 @@ _"Chrome will consume all"_
 ![](https://terraria.wiki.gg/images/e/e2/Ancient_Manipulator.png)[Ancient Manipulator](https://terraria.wiki.gg/wiki/Ancient_Manipulator)   
 ### MK1 Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftShotgun.png) [Makeshift Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Shotgun) (1)   
-![](https://terraria.wiki.gg/images/e/e0/Vortex_Fragment.png) [Vortex Fragment](https://terraria.wiki.gg/wiki/Vortex_Fragment) (10)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Chrome.png) [Chrome Sample](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Chrome-Sample) (1) 
 ### MK2 Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun1.png) EvoChrome Shotgun MK1 (1)  
-![](https://terraria.wiki.gg/images/b/b0/Nebula_Fragment.png) [Nebula Fragment](https://terraria.wiki.gg/wiki/Nebula_Fragment) (10) 
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Chrome.png) [Chrome Sample](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Chrome-Sample) (2) 
 ### MK3 Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun2.png) EvoChrome Shotgun MK2 (1)  
-![](https://terraria.wiki.gg/images/e/ec/Stardust_Fragment.png) [Stardust Fragment](https://terraria.wiki.gg/wiki/Stardust_Fragment) (10) 
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Chrome.png) [Chrome Sample](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Chrome-Sample) (3)  
 ### MK4 Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun3.png) EvoChrome Shotgun MK3 (1)  
-![](https://terraria.wiki.gg/images/2/26/Solar_Fragment.png) [Solar Fragment](https://terraria.wiki.gg/wiki/Solar_Fragment) (10)
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Chrome.png) [Chrome Sample](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Chrome-Sample) (4) 
 ### MK5 Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/EvoChromeShotgun4.png) EvoChrome Shotgun MK4 (1)  
-![](https://terraria.wiki.gg/images/6/60/Luminite_Bar.png) [Luminite Bars](https://terraria.wiki.gg/wiki/Luminite_Bar) (10)    
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Chrome.png) [Chrome Sample](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Chrome-Sample) (5) 
 
 
 ## Notes

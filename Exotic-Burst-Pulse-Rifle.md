@@ -9,7 +9,7 @@
 * Velocity: 7  
 * Tooltip:  
 _Exotic Weapon_   
-_a Magic rifle that fires a 3 projectiles in a burst that explodes upon impact_  
+_a Magic rifle that fires 3 projectiles in a burst_  
 _"Kymera's weapon of choice"_  
 * Rarity: Exotic  
 * Sell: 15 Gold  

@@ -8,6 +8,7 @@
 * Use Time: 45  
 * Velocity: 20  
 * Tooltip:   
+_Exotic Weapon_  
 _A single slug "Shotgun" that fires a projectile which destroys tiles_    
 _"Chaos Double Agent's weapon of choice"_  
 * Rarity: Exotic  

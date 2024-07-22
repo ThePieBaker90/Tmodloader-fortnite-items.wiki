@@ -25,7 +25,7 @@ _"Deadfire's Weapon of Choice"_
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)  
 ![](https://calamitymod.wiki.gg/images/8/84/Essence_of_Eleum.png) [Essence of Eleum](https://calamitymod.wiki.gg/wiki/Essence_of_Eleum) (5)  
 ![](https://calamitymod.wiki.gg/images/2/21/Essence_of_Sunlight.png) [Essence of Sunlight](https://calamitymod.wiki.gg/wiki/Essence_of_Sunlight) (5)  
-![](https://calamitymod.wiki.gg/images/7/7c/Essence_of_Chaos.png) [Essence of Havoc](https://calamitymod.wiki.gg/wiki/Essence_of_Havoc) (5)  
+![](https://calamitymod.wiki.gg/images/8/85/Essence_of_Havoc.png) [Essence of Havoc](https://calamitymod.wiki.gg/wiki/Essence_of_Havoc) (5)  
 
 ## Notes
 * This is intended to be a hardmode exotic variant of the six shooter which has a chance to output insane amounts of damage

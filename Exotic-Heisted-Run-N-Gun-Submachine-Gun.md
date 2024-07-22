@@ -7,6 +7,7 @@
 * Use Time: 2  
 * Velocity: 5  
 * Tooltip:   
+_Exotic Weapon_  
 _70% chance to not consume ammo_  
 _Turns musket balls into high velocity bullets_  
 _Grants the holder the "Slapped Up" buff_  

@@ -26,5 +26,5 @@ _"Reese's weapon of choice"_
 ![](https://terraria.wiki.gg/images/8/8d/Spooky_Twig.png) [Spooky Twig](https://terraria.wiki.gg/wiki/Spooky_Twig) (1) or ![](https://terraria.wiki.gg/images/a/a1/Black_Fairy_Dust.png) [Black Fairy Dust](https://terraria.wiki.gg/wiki/Black_Fairy_Dust) (1)
 
 ## Notes
-* This is intended to be a post pumpkin moon pistol that weakens enemies and makes them visible in the dark.  
+* This is intended to be a post pumpkin moon pistol that weakens and highlights enemies who are hit.
 

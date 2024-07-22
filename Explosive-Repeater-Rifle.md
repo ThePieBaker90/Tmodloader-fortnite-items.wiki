@@ -11,7 +11,7 @@
 _A sniper rifle that shoots explosive rounds_  
 _"Add some boom to your shot!"_  
 * Rarity: LightRed
-* Sell: 50 Silver (See notes)
+* Sell: 15 Gold
 * Research: 1 Required  
 * Uses Ammo: Bullets   
 

@@ -36,7 +36,7 @@ _"Goldie's Weapon of Choice"_
 ### Ingredients:  
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/MavenAutoShotgun.png) [Maven Auto Shotgun](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Maven-Auto-Shotgun) (1)     
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticEssence.png) [Exotic Essence](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Exotic-Essence) (1)   
-![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1) 
+![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1)  
 ![](https://terraria.wiki.gg/images/e/e0/Vortex_Fragment.png) [Vortex Fragment](https://terraria.wiki.gg/wiki/Vortex_Fragment) (12)
 
 ## Notes

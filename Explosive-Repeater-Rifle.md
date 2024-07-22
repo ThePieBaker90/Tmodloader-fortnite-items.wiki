@@ -6,11 +6,11 @@
 * Knockback: 2
 * Critical Chance: 25%
 * Use Time: 46
-* Velocity: 200
+* Velocity: 16
 * Tooltip:  
 _A sniper rifle that shoots explosive rounds_  
 _"Add some boom to your shot!"_  
-* Rarity: LightRed
+* Rarity: Light Red
 * Sell: 15 Gold
 * Research: 1 Required  
 * Uses Ammo: Bullets   
@@ -24,9 +24,6 @@ _"Add some boom to your shot!"_
 ![](https://terraria.wiki.gg/images/0/02/Soul_of_Night.gif) [Soul of Night](https://terraria.wiki.gg/wiki/Soul_of_Night) (5)  
 ![](https://terraria.wiki.gg/images/b/b2/Mythril_Bar.png) [Mythril Bar](https://terraria.wiki.gg/wiki/Mythril_Bar) (12) or ![](https://terraria.wiki.gg/images/2/2e/Orichalcum_Bar.png) [Orichalcum Bar](https://terraria.wiki.gg/wiki/Orichalcum_Bar) (12)  
 
-
-
 ## Notes
 * This is intended to be a an early hardmode sniper rifle which fires explosive rounds 
 * Has the ability to scope
-* Sell price is way off, it will be fixed in a future update

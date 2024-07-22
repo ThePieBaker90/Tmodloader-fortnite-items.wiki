@@ -7,6 +7,7 @@
 * Critical Chance: 4%  
 * Velocity: 5  
 * Tooltip:   
+_Exotic Weapon_  
 _40% chance to not use ammo_  
 _Fires two bullets per shot_  
 _Right click performs a Zero Point Blink_  

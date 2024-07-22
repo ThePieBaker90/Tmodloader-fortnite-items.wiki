@@ -8,6 +8,7 @@
 * Use Time: 13  
 * Velocity: 15  
 * Tooltip:  
+_Exotic Weapon_
 _Shoots six shots before needing to reload_  
 _Incapable of critical shots, however has a 10% chance to fire a shot for 5x damage_  
 _"Deadfire's Weapon of Choice"_  

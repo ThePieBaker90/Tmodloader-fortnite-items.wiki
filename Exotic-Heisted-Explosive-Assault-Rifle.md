@@ -7,6 +7,7 @@
 * Use Time: 17  
 * Velocity: 20  
 * Tooltip:   
+_Exotic Weapon_  
 _25% chance to not consume ammo_   
 _Fires an explosive projectile_  
 _"Cold Blooded Ace's weapon of choice"_  

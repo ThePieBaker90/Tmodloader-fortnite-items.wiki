@@ -38,7 +38,7 @@ _"Mancake's Weapon of Choice"_
 
 ## Notes
 * This is intended to be a revolver with a slow firing rate but high damage
-* Has 40 Armor Penetration 
+* Has 20 Armor Penetration 
 * Has the ability to scope
 * Grants the holder the ![](https://terraria.wiki.gg/images/4/4b/Hunter.png) [Hunter](https://terraria.wiki.gg/wiki/Buffs) Buff
 

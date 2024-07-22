@@ -6,7 +6,7 @@
 * Knockback: 3  
 * Critical Chance: 4%  
 * Use Time: 9  
-* Velocity: 200  
+* Velocity: 9  
 * Tooltip:  
 _Exotic Weapon_   
 _35% chance to not use ammo_  

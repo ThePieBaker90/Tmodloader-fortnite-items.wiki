@@ -9,7 +9,6 @@
 * Tooltip:   
 _25% chance to not consume ammo_   
 _Fires an explosive projectile_  
-_Right click to zoom out_  
 _"Cold Blooded Ace's weapon of choice"_  
 * Rarity: Exotic  
 * Sell: 7 Gold 20 Silver  

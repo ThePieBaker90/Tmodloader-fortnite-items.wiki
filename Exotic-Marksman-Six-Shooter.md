@@ -29,4 +29,4 @@ _"Deadfire's Weapon of Choice"_
 
 ## Notes
 * This is intended to be a hardmode exotic variant of the six shooter which has a chance to output insane amounts of damage
-* The weapon has a 5% chance to deal 5 times the original damage 
+* The weapon has a 10% chance to deal 5 times the original damage 

@@ -2,6 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/ExoticHeistedBlinkMagSMG.png)
 ## Weapon Stats
 * Type: Weapon  
+* Damage: 40 (Ranged) 
 * Knockback: 0.1  
 * Critical Chance: 4%  
 * Velocity: 5  
@@ -17,10 +18,8 @@ _"Double Agent Hush's weapon of choice"_
 
 ## Weapon Stat Changes
 ### Calamity is Installed:
-* Damage: 33 (Ranged) 
 * Use Time: 6  
 ### Calamity is not Installed:
-* Damage: 40 (Ranged) 
 * Use Time: 5  
 
 ## Calamity Exclusive Recipe

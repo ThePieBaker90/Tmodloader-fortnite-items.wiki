@@ -6,7 +6,7 @@
 * Knockback: 3  
 * Critical Chance: 25%  
 * Use Time: 10  
-* Velocity: 15  
+* Velocity: 7  
 * Tooltip:  
 _33% chance to not use ammo_  
 _Gives the user the "Otherworldly Gravity" buff_  

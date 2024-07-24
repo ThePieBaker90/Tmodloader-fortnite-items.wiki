@@ -6,7 +6,7 @@
 * Knockback: 3  
 * Critical Chance: 29%  
 * Use Time: 45  
-* Velocity: 30  
+* Velocity: 16  
 * Tooltip:   
 _A single slug shotgun with a high crit rate_    
 _"Is it really a shotgun at this point?"_  

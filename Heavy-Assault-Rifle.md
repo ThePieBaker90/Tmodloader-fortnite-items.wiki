@@ -9,7 +9,6 @@
 * Velocity: 40  
 * Tooltip:  
 _Fires high velocity bullets instead of musket balls_  
-_a slow assault rifle that deals lots of damage_  
 _"Hit em Hard!"_  
 * Rarity: Yellow  
 * Sell: 10 Gold  

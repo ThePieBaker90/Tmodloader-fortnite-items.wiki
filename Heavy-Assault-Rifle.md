@@ -28,4 +28,4 @@ _"Hit em Hard!"_
 
 ## Notes
 * This is intended a slow firing assault rifle with high armor penetration
-* Has 70 Armor Penetration
+* Has 40 Armor Penetration

@@ -6,11 +6,10 @@
 * Knockback: 2  
 * Critical Chance: 14%  
 * Use Time: 90  
-* Velocity: 200  
+* Velocity: 16  
 * Tooltip:   
 _Cannot fire chlorophyte bullets_   
-_Turns musket balls into high velocity bullets_  
-_Fires a high damage bullet at the cost of firing speed_  
+_Turns musket balls into high velocity bullets_   
 _"Boom, Headshot"_  
 * Rarity: Lime 
 * Sell: 10 Gold 50 Silver  
@@ -30,4 +29,4 @@ or
 
 ## Notes
 * This is intended to be a very high single target weapon that rewards precision with high damage and punishes missing with a slow speed  
-* Has 200 Armor Penetration
+* Has 50 Armor Penetration

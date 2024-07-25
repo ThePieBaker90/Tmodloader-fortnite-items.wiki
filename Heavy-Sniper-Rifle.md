@@ -24,6 +24,7 @@ _"Boom, Headshot"_
 ![](https://terraria.wiki.gg/images/c/cf/Sniper_Rifle.png) [Sniper Rifle](https://terraria.wiki.gg/wiki/Sniper_Rifle) (1)  
 or  
 ![](https://terraria.wiki.gg/images/6/63/Shroomite_Bar.png) [Shroomite Bar](https://terraria.wiki.gg/wiki/Shroomite_Bar) (12)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/raw/master/Assets/Textures/MakeshiftSniper.png) [Makeshift Sniper Rifle](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Makeshift-Sniper-Rifle) (1)  
 ![](https://terraria.wiki.gg/images/3/3a/Sniper_Scope.png) [Sniper Scope](https://terraria.wiki.gg/wiki/Sniper_Scope) (1)  
 ![](https://terraria.wiki.gg/images/c/cf/Illegal_Gun_Parts.png) [Illegal Gun Parts](https://terraria.wiki.gg/wiki/Illegal_Gun_Parts) (1) 
 

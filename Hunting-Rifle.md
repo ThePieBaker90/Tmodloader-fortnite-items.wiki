@@ -2,7 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HuntingRifle.png)
 ## Weapon Stats
 * Type: Weapon  
-* Damage: 175 (Ranged)  
+* Damage: 200 (Ranged)  
 * Knockback: 2  
 * Critical Chance: 20%  
 * Use Time: 30  

@@ -8,7 +8,7 @@
 * Use Time: 20  
 * Velocity: 40  
 * Tooltip:  
-_Fires high velocity bullets instead of musket balls_  
+_Turns musket balls into high velocity bullets_  
 _"Hit em Hard!"_  
 * Rarity: Yellow  
 * Sell: 10 Gold  

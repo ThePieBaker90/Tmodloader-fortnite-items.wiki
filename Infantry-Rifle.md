@@ -8,7 +8,6 @@
 * Use Time: 20  
 * Velocity: 100  
 * Tooltip:   
-_a longer range rifle_  
 _Fires a high velocity bullet instead of musket balls_  
 _"When a sniper rifle and an assault rifle meet..."_  
 * Rarity: Light Red  

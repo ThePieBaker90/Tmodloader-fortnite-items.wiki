@@ -7,7 +7,7 @@
 * Knockback: 2  
 * Critical Chance: 20%  
 * Use Time: 30  
-* Velocity: 200  
+* Velocity: 14  
 * Tooltip:   
 _Turns musket balls into high velocity bullets_   
 _"For... Hunting... "_  

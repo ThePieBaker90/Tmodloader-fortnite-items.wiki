@@ -8,7 +8,7 @@
 * Use Time: 20  
 * Velocity: 100  
 * Tooltip:   
-_Fires a high velocity bullet instead of musket balls_  
+_Turns musket balls into high velocity bullets_  
 _"When a sniper rifle and an assault rifle meet..."_  
 * Rarity: Light Red  
 * Sell: 5 Gold  

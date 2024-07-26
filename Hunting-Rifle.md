@@ -2,8 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/HuntingRifle.png)
 ## Weapon Stats
 * Type: Weapon  
-* Damage: 125 (Ranged)  
-(If Calamity Mod is installed then damage is 260 ranged)  
+* Damage: 175 (Ranged)  
 * Knockback: 2  
 * Critical Chance: 20%  
 * Use Time: 30  

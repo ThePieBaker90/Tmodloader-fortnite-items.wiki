@@ -18,6 +18,7 @@ _"\*Teleports Behind You\*"_
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
 ### Ingredients:  
 ![](https://terraria.wiki.gg/images/c/c2/Muramasa.png) [Muramasa](https://terraria.wiki.gg/wiki/Muramasa) (1)  
+![](https://terraria.wiki.gg/images/a/ae/Large_Amethyst.png) [Large Amethyst](https://terraria.wiki.gg/wiki/Large_Gems) (1)  
 ![](https://terraria.wiki.gg/images/0/03/Chlorophyte_Bar.png) [Chlorophyte Bar](https://terraria.wiki.gg/wiki/Chlorophyte_Bar) (12)  
 
 ## Notes

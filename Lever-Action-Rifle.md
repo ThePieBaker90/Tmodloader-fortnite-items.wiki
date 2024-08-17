@@ -25,4 +25,3 @@ _"Not to be confused with a button action rifle"_
 ## Notes
 * This is intended to be a post goblin army sniper rifle with a comparatively fast fire rate and moderate damage. 
 * Has the ability to scope
-* Recipe was changed in 3.13, this page has not yet been updated to reflect those changes!

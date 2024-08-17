@@ -20,7 +20,7 @@ _"MEGA City's most manufactured firearm 30 years in a row!"_
 ### Crafting Station:   
 ![](https://terraria.wiki.gg/images/7/78/Adamantite_Forge.png) [Adamantite Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges) or ![](https://terraria.wiki.gg/images/c/c6/Titanium_Forge.png) [Titanium Forge](https://terraria.wiki.gg/wiki/Hardmode_Forges)   
 ### Ingredients:  
-![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/Pistol.png) [Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/Pistol) (1)  
+![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/MakeshiftPistol.png) [Makeshift Pistol](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/wiki/MakeshiftPistol) (1)  
 ![](https://terraria.wiki.gg/images/a/ad/Soul_of_Fright.gif) [Soul of Fright](https://terraria.wiki.gg/wiki/Soul_of_Fright) (1)  
 ![](https://terraria.wiki.gg/images/4/44/Soul_of_Might.gif) [Soul of Might](https://terraria.wiki.gg/wiki/Soul_of_Might) (1)  
 ![](https://terraria.wiki.gg/images/9/98/Soul_of_Sight.gif) [Soul of Sight](https://terraria.wiki.gg/wiki/Soul_of_Sight) (1)  

@@ -8,7 +8,6 @@
 * Use Time: 50
 * Velocity: 10
 * Tooltip:  
-_A sniper rifle that shoots at a faster than usual speed_  
 _"Not to be confused with a button action rifle"_  
 * Rarity: Green
 * Sell: 7 Gold 50 Silver

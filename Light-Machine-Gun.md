@@ -2,7 +2,7 @@
 ![](https://github.com/ThePieBaker90/Tmodloader-fortnite-items/blob/master/Assets/Textures/LMG.png)
 ## Weapon Stats
 * Type: Weapon  
-* Damage: 75 (Ranged)  
+* Damage: 90 (Ranged)  
 * Knockback: 0.3  
 * Critical Chance: 4%  
 * Use Time: 7  

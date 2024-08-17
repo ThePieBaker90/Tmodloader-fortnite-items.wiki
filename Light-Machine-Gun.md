@@ -16,7 +16,7 @@ _"Hit em hard and fast... or miss em hard and fast"_
 * Uses Ammo: Bullets   
 
 ## Dropped By
-![](https://terraria.wiki.gg/images/e/e9/Map_Icon_Duke_Fishron.png) [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) (20%)
+![](https://terraria.wiki.gg/images/e/e9/Map_Icon_Duke_Fishron.png) [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) (33%)
 
 ## Notes
 * This is intended to be an inaccurate but fast and hard hitting assault rifle   

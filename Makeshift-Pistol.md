@@ -6,7 +6,7 @@
 * Knockback: 3  
 * Critical Chance: 4%  
 * Use Time: 60  
-* Velocity: 15  
+* Velocity: 5  
 * Tooltip:  
 _"It shoots"_  
 * Rarity: Blue  

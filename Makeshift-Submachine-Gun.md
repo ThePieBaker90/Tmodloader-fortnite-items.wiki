@@ -6,7 +6,7 @@
 * Knockback: 0.1  
 * Critical Chance: 4%  
 * Use Time: 15  
-* Velocity: 15  
+* Velocity: 6  
 * Tooltip:  
 _20% chance to not consume ammo_  
 _"Can kill with enough time"_  

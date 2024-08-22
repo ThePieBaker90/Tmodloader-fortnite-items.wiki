@@ -6,7 +6,7 @@
 * Knockback: 0.1  
 * Critical Chance: 4%  
 * Use Time: 25  
-* Velocity: 15  
+* Velocity: 8  
 * Tooltip:  
 _10% chance to not consume ammo_  
 _"Atleast you can craft with it"_  

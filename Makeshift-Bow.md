@@ -8,7 +8,6 @@
 * Use Time: 30  
 * Velocity: 15  
 * Tooltip:  
-_Shoots arrows at a high velocity_  
 _"a precursor to the sniper rifle"_  
 * Rarity: Blue  
 * Sell: 10 Silver  

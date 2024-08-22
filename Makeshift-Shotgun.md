@@ -6,7 +6,7 @@
 * Knockback: 2  
 * Critical Chance: 4%  
 * Use Time: 65  
-* Velocity: 15  
+* Velocity: 5  
 * Tooltip:  
 _"Better than nothin'"_  
 * Rarity: Blue  

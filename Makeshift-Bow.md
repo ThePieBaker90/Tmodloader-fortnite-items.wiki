@@ -8,7 +8,7 @@
 * Use Time: 30  
 * Velocity: 15  
 * Tooltip:  
-_"a precursor to the sniper rifle"_  
+_"Boney Burb's finest weaponry"_  
 * Rarity: Blue  
 * Sell: 10 Silver  
 * Research: 1 Required  

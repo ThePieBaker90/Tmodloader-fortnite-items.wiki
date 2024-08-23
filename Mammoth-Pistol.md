@@ -20,5 +20,5 @@ _"The big iron on his hip"_
 ![](https://terraria.wiki.gg/images/b/b7/Map_Icon_Golem.png) [Golem](https://terraria.wiki.gg/wiki/Golem) (8.33%)
 
 ## Notes
-* This is intended to be a very high damage pistol that hits hard against even the toughest foes, but has a very very slow fire speed
+* This is intended to be a very high damage pistol with high armor penetration, but has a very slow fire speed
 
